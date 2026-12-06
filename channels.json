@@ -1,0 +1,1222 @@
+[
+  {
+    "id": "gen_1",
+    "name": "الجزيرة الاخبارية",
+    "category": "news",
+    "streamUrl": "https://live-hls-apps-aja-v3-fa.getaj.net/AJA/index.m3u8?v=1793536282",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1793536282_547.jpg",
+    "sourceOrder": 1,
+    "defaultSourceOrder": 1
+  },
+  {
+    "id": "gen_4",
+    "name": "الجزيرة الان",
+    "category": "news",
+    "streamUrl": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8?v=1793536315",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1793536315_670.jpg",
+    "sourceOrder": 2,
+    "defaultSourceOrder": 2
+  },
+  {
+    "id": "gen_3",
+    "name": "الجزيرة مباشر",
+    "category": "news",
+    "streamUrl": "https://live-hls-web-ajm.getaj.net/AJM/index.m3u8?v=1793536332",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1793536332_596.jpg",
+    "sourceOrder": 3,
+    "defaultSourceOrder": 3
+  },
+  {
+    "id": "gen_7",
+    "name": "العربية الحدث",
+    "category": "news",
+    "streamUrl": "https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/01/picsart_23-01-27_17-25-15-601.jpg",
+    "sourceOrder": 4,
+    "defaultSourceOrder": 4
+  },
+  {
+    "id": "gen_5",
+    "name": "العربية الاخبارية",
+    "category": "news",
+    "streamUrl": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/01/picsart_23-01-27_16-00-52-761.jpg",
+    "sourceOrder": 5,
+    "defaultSourceOrder": 5
+  },
+  {
+    "id": "gen_6",
+    "name": "العربية انكليزي",
+    "category": "news",
+    "streamUrl": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2856298835688666255409253.jpg",
+    "sourceOrder": 6,
+    "defaultSourceOrder": 6
+  },
+  {
+    "id": "gen_8",
+    "name": "سكاي نيوز عربية",
+    "category": "news",
+    "streamUrl": "https://stream.skynewsarabia.com/ott/ott.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/01/picsart_23-01-27_17-27-31-365.jpg",
+    "sourceOrder": 7,
+    "defaultSourceOrder": 7
+  },
+  {
+    "id": "gen_9",
+    "name": "الشرق للاخبار",
+    "category": "news",
+    "streamUrl": "https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/01/picsart_23-01-27_17-31-35-110.jpg",
+    "sourceOrder": 8,
+    "defaultSourceOrder": 8
+  },
+  {
+    "id": "gen_10",
+    "name": "فرنسا 24",
+    "category": "news",
+    "streamUrl": "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/01/picsart_23-01-27_17-45-10-629.jpg",
+    "sourceOrder": 9,
+    "defaultSourceOrder": 9
+  },
+  {
+    "id": "gen_11",
+    "name": "بي بي سي عربية",
+    "category": "news",
+    "streamUrl": "https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/01/picsart_23-01-27_17-43-34-409.jpg",
+    "sourceOrder": 10,
+    "defaultSourceOrder": 10
+  },
+  {
+    "id": "gen_12",
+    "name": "CNBC عربية",
+    "category": "news",
+    "streamUrl": "https://cnbc-live.akamaized.net/cnbc/master.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2819297399486263970066561.jpg",
+    "sourceOrder": 11,
+    "defaultSourceOrder": 11
+  },
+  {
+    "id": "gen_129",
+    "name": "i24 news",
+    "category": "news",
+    "streamUrl": "https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8?v=1793143648",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1793143648_105.jpg",
+    "sourceOrder": 12,
+    "defaultSourceOrder": 12
+  },
+  {
+    "id": "gen_13",
+    "name": "الاخبارية السورية",
+    "category": "news",
+    "streamUrl": "https://185.9.2.18/chid_423/index.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2857293132531285644620021.jpg",
+    "sourceOrder": 13,
+    "defaultSourceOrder": 13
+  },
+  {
+    "id": "gen_14",
+    "name": "الميادين",
+    "category": "news",
+    "streamUrl": "https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/01/picsart_23-01-27_17-34-32-115.jpg",
+    "sourceOrder": 14,
+    "defaultSourceOrder": 14
+  },
+  {
+    "id": "gen_15",
+    "name": "روسيا اليوم",
+    "category": "news",
+    "streamUrl": "https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2814297285579058282028762.jpg",
+    "sourceOrder": 15,
+    "defaultSourceOrder": 15
+  },
+  {
+    "id": "gen_17",
+    "name": "iNEWS",
+    "category": "news",
+    "streamUrl": "https://live.i-news.tv/hls/stream.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2853291365820027627903496.jpg",
+    "sourceOrder": 16,
+    "defaultSourceOrder": 16
+  },
+  {
+    "id": "gen_18",
+    "name": "DW",
+    "category": "news",
+    "streamUrl": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2816291687806599158326959.jpg",
+    "sourceOrder": 17,
+    "defaultSourceOrder": 17
+  },
+  {
+    "id": "gen_19",
+    "name": "DHA",
+    "category": "news",
+    "streamUrl": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images281729166899118578074884.jpg",
+    "sourceOrder": 18,
+    "defaultSourceOrder": 18
+  },
+  {
+    "id": "gen_162",
+    "name": "now عريية",
+    "category": "news",
+    "streamUrl": "https://live.nowtelly.com/now_arabic/live/playlist.m3u8?v=1794239214",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794239214_349.jpg",
+    "sourceOrder": 19,
+    "defaultSourceOrder": 19
+  },
+  {
+    "id": "gen_20",
+    "name": "تلفزيون سوريا",
+    "category": "monoat",
+    "streamUrl": "https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/04/defimage3969569012490519141.png",
+    "sourceOrder": 20,
+    "defaultSourceOrder": 20
+  },
+  {
+    "id": "gen_21",
+    "name": "سوريا الثانية",
+    "category": "monoat",
+    "streamUrl": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/04/images2395502146540845444.jpeg",
+    "sourceOrder": 21,
+    "defaultSourceOrder": 21
+  },
+  {
+    "id": "gen_22",
+    "name": "السورية",
+    "category": "monoat",
+    "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2858292012326577540238167.jpg",
+    "sourceOrder": 22,
+    "defaultSourceOrder": 22
+  },
+  {
+    "id": "gen_23",
+    "name": "LTV SYRIA",
+    "category": "monoat",
+    "streamUrl": "https://cdn.streamlane.tv/hls/ltv/master.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/04/d8aad986d8b2d98ad984281293318575537335798155.jpg",
+    "sourceOrder": 23,
+    "defaultSourceOrder": 23
+  },
+  {
+    "id": "gen_25",
+    "name": "حلب اليوم",
+    "category": "monoat",
+    "streamUrl": "https://halabtoday-live.lg.mncdn.halabtoday/livestream/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2866291076708354363442836.jpg",
+    "sourceOrder": 24,
+    "defaultSourceOrder": 24
+  },
+  {
+    "id": "gen_26",
+    "name": "الشرق الوثائقية",
+    "category": "monoat",
+    "streamUrl": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2859298908898068778645504.jpg",
+    "sourceOrder": 25,
+    "defaultSourceOrder": 25
+  },
+  {
+    "id": "gen_27",
+    "name": "الشرق ديسكفري",
+    "category": "monoat",
+    "streamUrl": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2861293646638153952775830.jpg",
+    "sourceOrder": 26,
+    "defaultSourceOrder": 26
+  },
+  {
+    "id": "gen_28",
+    "name": "باب الحارة",
+    "category": "aflam",
+    "streamUrl": "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8?v=1795167915",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2862295367344598455271998.jpg",
+    "sourceOrder": 27,
+    "defaultSourceOrder": 27
+  },
+  {
+    "id": "gen_29",
+    "name": "مرايا",
+    "category": "monoat",
+    "streamUrl": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/picsart_26-09-03_12-26-21-314503980207678808934.jpg",
+    "sourceOrder": 28,
+    "defaultSourceOrder": 28
+  },
+  {
+    "id": "gen_30",
+    "name": "MOVIES T",
+    "category": "aflam",
+    "streamUrl": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8?v=1795167933",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/picsart_26-09-03_12-32-08-2853886749164555009996.jpg",
+    "sourceOrder": 29,
+    "defaultSourceOrder": 29
+  },
+  {
+    "id": "gen_31",
+    "name": "MOVIES ACTION",
+    "category": "aflam",
+    "streamUrl": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8?v=1795167956",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/picsart_26-09-03_12-38-36-654857212792572645302.jpg",
+    "sourceOrder": 30,
+    "defaultSourceOrder": 30
+  },
+  {
+    "id": "gen_32",
+    "name": "فيروز",
+    "category": "monoat",
+    "streamUrl": "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2863294366907092562534791.jpg",
+    "sourceOrder": 31,
+    "defaultSourceOrder": 31
+  },
+  {
+    "id": "gen_33",
+    "name": "العربية الاقتصادية",
+    "category": "news",
+    "streamUrl": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/04/d8aad986d8b2d98ad984282298921269910408956068.jpg",
+    "sourceOrder": 32,
+    "defaultSourceOrder": 32
+  },
+  {
+    "id": "gen_34",
+    "name": "العربية برامج",
+    "category": "monoat",
+    "streamUrl": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/04/d8aad986d8b2d98ad98457053676586798219.jpg",
+    "sourceOrder": 33,
+    "defaultSourceOrder": 33
+  },
+  {
+    "id": "gen_36",
+    "name": "اليوم",
+    "category": "news",
+    "streamUrl": "https://iko-live.akamaized.net/AlyuamTV/master.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/05/d8aad986d8b2d98ad984289295645141147891945658.jpg",
+    "sourceOrder": 34,
+    "defaultSourceOrder": 34
+  },
+  {
+    "id": "gen_37",
+    "name": "هنا لندن",
+    "category": "monoat",
+    "streamUrl": "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images286729476379638204264755.jpg",
+    "sourceOrder": 35,
+    "defaultSourceOrder": 35
+  },
+  {
+    "id": "gen_39",
+    "name": "سبيستون",
+    "category": "kids",
+    "streamUrl": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/03/picsart_23-03-03_13-07-34-468.jpg",
+    "sourceOrder": 36,
+    "defaultSourceOrder": 36
+  },
+  {
+    "id": "gen_38",
+    "name": "MBC 3",
+    "category": "kids",
+    "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/03/picsart_23-03-03_13-01-45-799.jpg",
+    "sourceOrder": 37,
+    "defaultSourceOrder": 37
+  },
+  {
+    "id": "gen_40",
+    "name": "هيرو ترو",
+    "category": "kids",
+    "streamUrl": "https://lbgo.bozztv.com/ssh101/ssh101/hemotro/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2869293771258821029509177.jpg",
+    "sourceOrder": 38,
+    "defaultSourceOrder": 38
+  },
+  {
+    "id": "gen_41",
+    "name": "اطفال ومواهب",
+    "category": "kids",
+    "streamUrl": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://i.imgur.com/Y2BqP9m.png",
+    "sourceOrder": 39,
+    "defaultSourceOrder": 39
+  },
+  {
+    "id": "gen_42",
+    "name": "gulii girl",
+    "category": "kids",
+    "streamUrl": "https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2874297279090924882401179.jpg",
+    "sourceOrder": 40,
+    "defaultSourceOrder": 40
+  },
+  {
+    "id": "gen_43",
+    "name": "كوجي",
+    "category": "kids",
+    "streamUrl": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2875294188971807978455252.jpg",
+    "sourceOrder": 41,
+    "defaultSourceOrder": 41
+  },
+  {
+    "id": "gen_44",
+    "name": "بيبي فرست",
+    "category": "kids",
+    "streamUrl": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2820297915856401934318181.jpg",
+    "sourceOrder": 42,
+    "defaultSourceOrder": 42
+  },
+  {
+    "id": "gen_55",
+    "name": "المستقبل",
+    "category": "monoat",
+    "streamUrl": "https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/04/images281294480125629386148665.jpg",
+    "sourceOrder": 43,
+    "defaultSourceOrder": 43
+  },
+  {
+    "id": "gen_56",
+    "name": "mtv",
+    "category": "monoat",
+    "streamUrl": "https://hms.pfs.gdn/v1/broadcast/mtv/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/04/d8aad986d8b2d98ad984284296982084874550376107.jpg",
+    "sourceOrder": 44,
+    "defaultSourceOrder": 44
+  },
+  {
+    "id": "gen_57",
+    "name": "one tv",
+    "category": "monoat",
+    "streamUrl": "https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/04/d8aad986d8b2d98ad984285296938689554179198073.jpg",
+    "sourceOrder": 45,
+    "defaultSourceOrder": 45
+  },
+  {
+    "id": "gen_58",
+    "name": "TL لبنان",
+    "category": "monoat",
+    "streamUrl": "https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/04/d8aad986d8b2d98ad984283293585477158857075091.jpg",
+    "sourceOrder": 46,
+    "defaultSourceOrder": 46
+  },
+  {
+    "id": "gen_59",
+    "name": "زي الوان",
+    "category": "monoat",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=BWhQs6DO1sWXUQckTzD+4IN+GghKqDMMluzmXhJM09rfqkwwkRu9cCxMvgmRDCctWiktprHCEU140AlwAOQN5BvpVf8nDQW6pjidU37Ww8Vh61/I+eYEyN//xyPS9PNvhU3Ynt0cKywOxiZ28kVDnQNSd7wjKUIXsg3I5BhjwDPYe+VUanjTCT/NitPoVFB3ezNI0Qtv4eFRWKWwFcewbtAJSogEQuDjRj3Pc+aIWdWmWCPbvoxigghD3OtRyrJr8IHwqqJlmVcwXts4zFaktyameNAyZmsMlGp1b6cCv2/MZMJKTKQmFAxcVA3GzgYt6VVf38tfJfVwO893KQkiWA==#Intent;scheme=myapp;package=com.arix.player;end&v=1795168322",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/03/d8aad986d8b2d98ad984282329.jpeg",
+    "sourceOrder": 47,
+    "defaultSourceOrder": 47
+  },
+  {
+    "id": "gen_60",
+    "name": "زي افلام",
+    "category": "monoat",
+    "streamUrl": "https://weyyak-live.akamaized.net/weyyak_zee_aflam/index.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/03/d8aad986d8b2d98ad984281929.png",
+    "sourceOrder": 48,
+    "defaultSourceOrder": 48
+  },
+  {
+    "id": "gen_61",
+    "name": "MBC 1",
+    "category": "monoat",
+    "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8?v=1790883861",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2023/03/d8aad986d8b2d98ad984282029.png",
+    "sourceOrder": 49,
+    "defaultSourceOrder": 49
+  },
+  {
+    "id": "gen_63",
+    "name": "MBC MOOD",
+    "category": "monoat",
+    "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/images2868297466054110666445337.jpg",
+    "sourceOrder": 50,
+    "defaultSourceOrder": 50
+  },
+  {
+    "id": "gen_65",
+    "name": "السنة النبوية",
+    "category": "islam",
+    "streamUrl": "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/05/d8aad986d8b2d98ad984284295763149471188527240.jpg",
+    "sourceOrder": 51,
+    "defaultSourceOrder": 51
+  },
+  {
+    "id": "gen_66",
+    "name": "اقراء",
+    "category": "islam",
+    "streamUrl": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/05/d8aad986d8b2d98ad98428529284562670066395869.jpg",
+    "sourceOrder": 52,
+    "defaultSourceOrder": 52
+  },
+  {
+    "id": "gen_67",
+    "name": "اقراء قران",
+    "category": "islam",
+    "streamUrl": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/05/d8aad986d8b2d98ad98428529284562670066395869.jpg",
+    "sourceOrder": 53,
+    "defaultSourceOrder": 53
+  },
+  {
+    "id": "gen_68",
+    "name": "مكة",
+    "category": "islam",
+    "streamUrl": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/05/d8aad986d8b2d98ad984286296704368287364149598.jpg",
+    "sourceOrder": 54,
+    "defaultSourceOrder": 54
+  },
+  {
+    "id": "gen_70",
+    "name": "الكويت اثراء",
+    "category": "islam",
+    "streamUrl": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/05/d8aad986d8b2d98ad984287291560428172345528644.jpg",
+    "sourceOrder": 55,
+    "defaultSourceOrder": 55
+  },
+  {
+    "id": "gen_71",
+    "name": "الجزيرة الوثائقية",
+    "category": "monoat",
+    "streamUrl": "https://live-hls-web-ajd.getaj.net/AJD/index.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2025/05/d8aad986d8b2d98ad984288297402425690659400800.jpg",
+    "sourceOrder": 56,
+    "defaultSourceOrder": 56
+  },
+  {
+    "id": "gen_78",
+    "name": "TRT1",
+    "category": "monoat",
+    "streamUrl": "https://tv-trt1.medya.trt.com.tr/master.m3u8?v=1795305362",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/06/picsart_26-06-13_20-39-55-1785495011693326096667.jpg",
+    "sourceOrder": 57,
+    "defaultSourceOrder": 57
+  },
+  {
+    "id": "gen_80",
+    "name": "يمن شباب",
+    "category": "monoat",
+    "streamUrl": "https://yemenshabab.site:13334/app/live/ts:master.m3u8?v=1792445873",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1792445873_752.png",
+    "sourceOrder": 58,
+    "defaultSourceOrder": 58
+  },
+  {
+    "id": "gen_82",
+    "name": "سورة البقرة",
+    "category": "islam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=+ILxFI6ChFt5I0jpLBPDmiMhvURGHZW0G8B2r7vjCdCwuNGBd16q71gqpoLbHVzGfiEXKyAflYmxGiuglPK4WZV0HHgOjOI9vID4zwwUTc1NKUF6JvneG1HS/V+St68Y99xxcVsN7db8onTNO69NJHOKN90nY/LTi4gtGOEAbUUXeZ47VLs7883uZaqTfEWV6QZYGGpCm1dJVkww7C7bTEEqsypSOui1Xq1l6WoFAKyFOOdR0642eaglB4NaFIT4r0XZTC88HYDttR8dimAQdBTRe1qgAV1SEWXQIe3eHdzE53ShbjTOb2rWyFtVhQZOZ2XLdEdyBXG/phxttfTV0g==#Intent;scheme=myapp;package=com.arix.player;end&v=1792710317",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1792710263_657.jpg",
+    "sourceOrder": 59,
+    "defaultSourceOrder": 59
+  },
+  {
+    "id": "gen_83",
+    "name": "عبد الباسط",
+    "category": "islam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=uiDcGhquEjfjU4pDVbHkGfyd6rzsvP1SRtNYLiaEvhLlX4rwX2r4jqfOxOrNidjN0/lpRXIaZoj8efw05CHSTxgDPSRxjrZw3G7OAazN4LBPYLqd0UJNeMf3CwjRxO27IQxwfHA4PBdaVjSqutIswHd3mmK/vzowVPFJ5ezUufSVtx7sVfhTdY61sZpCAaHIVsGk5M889vTsJmiElFk8GHAXpimpA4ORy+ENlzb5k1s/ZMjjsB0Y15VEAvOMXEzTOOwYixnbuuvFffpIIt+TuUxXfIw5z0sirtILV03tO5QZCZyBb917XPZ9l2fC/Ufb#Intent;scheme=myapp;package=com.arix.player;end&v=1792710440",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1792710440_751.jpg",
+    "sourceOrder": 60,
+    "defaultSourceOrder": 60
+  },
+  {
+    "id": "gen_84",
+    "name": "الرقية الشرعية",
+    "category": "islam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=evi/J7ZfjKCd1J75teNbIgOuuWTu8qVWFu+GPFK6KL8G/pAPWEXwOHKjnyI18rJR1XgDvUOL4wF4AMphZpB8X9WitGQ+/ktrU2L0CE+V+Xr6G/hiwyUQSTqMZXnip/a13E6Eg6eEgYaMFOYI2hgAQ7RIOxXFUsOCvqH66Qyv0b0PjUFZL3b698oZSwcM8PB9PGnVXfJp4hqSEqizxBwkUKsWbg+e+lSy0Ob2CTJlgHYFD9kG92PQoqiwKmWcSMCFA665ZO7ypVYW74Y8Uroov9Dk7gMmGVOAglROkXDjNMZMV3yMOc9LIq7SC1dN7TuUGQmcgW/de1z2fZdnwv1H2w==#Intent;scheme=myapp;package=com.arix.player;end&v=1792710583",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1792710583_155.jpg",
+    "sourceOrder": 61,
+    "defaultSourceOrder": 61
+  },
+  {
+    "id": "gen_85",
+    "name": "محمد المنشاوي",
+    "category": "islam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=bA+4RPUKWWNU4NxrI1nsYVRbSWX8+KIT55C06rA2QOCZjNDH52PK/rNs8++kn2TZNeopJG4dYZSEXtLHWHvliyXMUDrQ/bHVgxSnyrHfJ8UCCpOiVn0cgKUre/jlUovypxA2P9tWIAdey5f4uxglvltv4/oSviHxxeFR5zqVHAwyXebO1G5BAbo1ex+restteInsTOztw244p8mWXF0Rr8Q7za/iuiSmKv3e9G7kitR1HHsCa29xaUuPRS8W+oF++dUJMLzxRnGJfJ2+QMyxMq1nkgUG3Qk93XRxcnQzzlbMZMJKTKQmFAxcVA3GzgYt6VVf38tfJfVwO893KQkiWA==#Intent;scheme=myapp;package=com.arix.player;end&v=1792710646",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1792710646_959.jpg",
+    "sourceOrder": 62,
+    "defaultSourceOrder": 62
+  },
+  {
+    "id": "gen_87",
+    "name": "بين سبورت 1",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=c/NajpsEsvqjHSuAq3hnl6VWI2c/9ONyuuOUCfFrZ7Fxb/8rC0hRCjS9bJIqT/8PLeTeGLUXhBkdgxYgTpwr3oOE8A9wZDb5UoRLwlXm0eQNHa4phHvUsHKA8eftwaT5Jozrvfvb4oQWV1Y2psNebxtCTrkX/LCAV7yrILgJnz/T3nIg0UX4oXWADPRd5VdYfZCXD773j8Cntt9llgxYOcPPfIYNGHofoD+BMGYmUW3E53ShbjTOb2rWyFtVhQZOZ2XLdEdyBXG/phxttfTV0g==#Intent;scheme=myapp;package=com.arix.player;end&v=1794048026",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/07/picsart_26-07-24_14-04-30-5207520120036092357227.jpg",
+    "sourceOrder": 63,
+    "defaultSourceOrder": 63
+  },
+  {
+    "id": "gen_88",
+    "name": "بين سبورت 2",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=c/NajpsEsvqjHSuAq3hnl0FGybVJPMHUNGvC13sZ7xcLU5gLc3y6Xxaw0xcY0mD6E0nl12OPe5LzdLq0i8j5DX602ppn1jO9M5NgS3mxKqu5dNVwpXX9JO6MEabMWTl7xyMaEtMidEcsNHDMsGA8NWfhWhGoUS+DaQN7CUe+8cNFimS5Ei7dstNtyQuOhcRcRdQKWvvNbeH+9MsX1Xis1/nLjGZckhZ7y1PtmGpeA/PDMrmNdRCkWgYolKS8wVUK9Eqo134wEteyvIIwAjs+e0JsK3yVzuSDtEJmPaxQCp8H1rmGkhuIytN9fvbl2v0wP87b47PZn0MhNpSPEaCHmoSFoub2pvohKOyLsMoVN+VxKwP+GixizUVVVHmbUYJS65NK8kQUu8S57IVcNsPP7n0mie21mXbR3CmpL8V5UPQUtXZgiWpan1J6qJif/P9T3/x0EWi838EaJPCAK4BCnaoB54AazTvhzVNYrnKDTYfBMLt1FL2N6X8KA39QTlg9Ud45ehEu5T+Wm8Npm8ZzJZx4dkllCinhIBhj7joFtgOwZMidpNF0P+yZ0Hroh+R4vAr7htPho1GSXuReiSLgBWcGUbkruUlkMfQ91LPgRVtp1iO6V8giapa6s9lWImlICk4HI44jobKmoGAl0KePPzniLrYBA+k6/J47Kjz5H+FlWQxSigauKZ493NWH4fjr/xk7e+dWNH/B3X0rzxSJQUVuDsrDkwPfh66bqpRP8JtkITXU5f2bOmqi3WQ5nlWJ5+N11bsyJ8BmZVhTR9p9fA==#Intent;scheme=myapp;package=com.arix.player;end&v=1793339985",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/07/picsart_26-07-24_14-05-15-0233965443826497128325.jpg",
+    "sourceOrder": 64,
+    "defaultSourceOrder": 64
+  },
+  {
+    "id": "gen_89",
+    "name": "بين سبورت 3",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=c/NajpsEsvqjHSuAq3hnlzWWO93rkQXi5xvL27pHYzxM+fqzabUDiw59EW4FaHHyvsW2TKXAiF4P1ACOAuGV/PbrK1LipZplsDE4/pyYP1yjpYnPxOuPT4nHXJ8RmMGF5/Tem4urbpfXp8xU4vZJ728+wRav6ZlBYr9zbu2/TjMIZH3a9+v7TkkJ+MOuhIP9xqNTdrsjWOARciq1DmDv3bJPzPE8Qc9LMANhfWIElX9NafLCnMgkYIl6iVdlK/iKk0igtJ7BJSjd76QIxH3dUCx5daubz89yrIB+bT9ZsT3MZMJKTKQmFAxcVA3GzgYt6VVf38tfJfVwO893KQkiWA==#Intent;scheme=myapp;package=com.arix.player;end&v=1795170791",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/07/picsart_26-07-24_14-06-06-6307303786872792120299.jpg",
+    "sourceOrder": 65,
+    "defaultSourceOrder": 65
+  },
+  {
+    "id": "gen_95",
+    "name": "بين سبورت 4",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=c/NajpsEsvqjHSuAq3hnl7njTavyyrMgGBSKXzY4A0lKsrHdmQsWb9nQunCI8foIAErpuzN2sWOeZ4MvWhp68OIIiuzXWNuYl2VH+vfnIXodJH/GRRkg7LQuOBhYX/eIS53PHYouNRwfCoP8ObSH/fQcFPTvt/BmKWKope/gz+4ztwu0zGVhS1VyXKXTUQ4xxz/L96spz8u/HAbrXIv22oN08KSswE3oExQrrsBS+57LzKKN1+5UyJWucN7gTGdjpm/7s7Zsmkwy+nuF9LoQp0iI83QnLqgFp8tK35I0tDG7xRCVa81006PUGZCkwyYIo3fFuQvJnxB+TPoI+6xoWA==#Intent;scheme=myapp;package=com.arix.player;end&v=1793012337",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/sport_logos/sp_1792442229_503.jpg",
+    "sourceOrder": 66,
+    "defaultSourceOrder": 66
+  },
+  {
+    "id": "gen_96",
+    "name": "بين سبورت 5",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=c/NajpsEsvqjHSuAq3hnl4vzS7daQAOKpbSIy2UCn2dtPS4M5YI/0lIHZ5nbapTs+hNPims059rPZnGspOCI9xYIM3cThqT72xGiNjfLuK/Rdn+srtvUFXe8YO8jSANLvc5AsEWRyLN9wpQ9olQgRuxPFR4riNlkjH+BAy9ge2tsLeSAUdhC8oRgsGfi9eSzTaB5ghsIsoFq2JTA8Jgj/dRJzLMwS8b4XUeEIKNFq+plLaOAxfP5pIzb8PhMoskiwpm1rTvT4d2YAl2OBQaLj09FjqerjOtONuDMchpPjX8=#Intent;scheme=myapp;package=com.arix.player;end&v=1795170906",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/sport_logos/sp_1792442401_481.jpg",
+    "sourceOrder": 67,
+    "defaultSourceOrder": 67
+  },
+  {
+    "id": "gen_97",
+    "name": "بين سبورت 6",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=c/NajpsEsvqjHSuAq3hnl9FJn4XAGEjqTlHV1t6Td0JKsrHdmQsWb9nQunCI8foIAErpuzN2sWOeZ4MvWhp68OIIiuzXWNuYl2VH+vfnIXodJH/GRRkg7LQuOBhYX/eI/wpM8Y88aQqemRnMmvgytfQcFPTvt/BmKWKope/gz+4ztwu0zGVhS1VyXKXTUQ4xxz/L96spz8u/HAbrXIv22oN08KSswE3oExQrrsBS+57LzKKN1+5UyJWucN7gTGdjpm/7s7Zsmkwy+nuF9LoQp51Phx7yXoxW5rBtBLOU1q+7xRCVa81006PUGZCkwyYIo3fFuQvJnxB+TPoI+6xoWA==#Intent;scheme=myapp;package=com.arix.player;end&v=1793012384",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/sport_logos/sp_1792442492_468.jpg",
+    "sourceOrder": 68,
+    "defaultSourceOrder": 68
+  },
+  {
+    "id": "gen_90",
+    "name": "الوان 1",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=jDHnc/Yg+5k9mk0wURt4tFGjJHEn4uvErUBkrIoRPKPlA/b5ysTWqqvxaY5IeDoKeqvhFqsiljoe6GxGpieCjM0WRsw8kYbA4CH1jJlFDDLCO2qT4rwNLzImK3nk3FARWCmKNNE4ZJb42kUsGWu6f2Ro8vhBLD3MC2RvU0E4ktqR1BL19wLydivslnPbez3GQK2zsvUrHX49P8fPxFVz6w/5AxsluW4o31RUkTTtvyAbPMJTUB7MNdlqD0dKYOQ2hJpkDovXosdWEulG3HfszOL+gU/o/zLExvs8HPGpfXyNX9+QDM7hQm88RkZN13xXBGG+GKG4j83JyAADERL7qQ==#Intent;scheme=myapp;package=com.arix.player;end&v=1795170497",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/picsart_26-09-06_15-06-40-9903641372746138563250.jpg",
+    "sourceOrder": 69,
+    "defaultSourceOrder": 69
+  },
+  {
+    "id": "gen_91",
+    "name": "الوان 2",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=jDHnc/Yg+5k9mk0wURt4tFGjJHEn4uvErUBkrIoRPKPg07gkvKU7l0qsnrs8veJKeqvhFqsiljoe6GxGpieCjM0WRsw8kYbA4CH1jJlFDDLCO2qT4rwNLzImK3nk3FARl2PDHhnTpOSd5cUopYs602Ro8vhBLD3MC2RvU0E4ktqR1BL19wLydivslnPbez3GQK2zsvUrHX49P8fPxFVz6w/5AxsluW4o31RUkTTtvyAbPMJTUB7MNdlqD0dKYOQ2hJpkDovXosdWEulG3HfszECe3zA7V3+ZiK41AEylvPWNX9+QDM7hQm88RkZN13xXBGG+GKG4j83JyAADERL7qQ==#Intent;scheme=myapp;package=com.arix.player;end&v=1795170603",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/picsart_26-09-06_15-07-01-8615121668349682657428.jpg",
+    "sourceOrder": 70,
+    "defaultSourceOrder": 70
+  },
+  {
+    "id": "gen_92",
+    "name": "الوان 3",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=jDHnc/Yg+5k9mk0wURt4tFGjJHEn4uvErUBkrIoRPKN52v7wSxkthE4I/KpklxlWeqvhFqsiljoe6GxGpieCjM0WRsw8kYbA4CH1jJlFDDLCO2qT4rwNLzImK3nk3FARDGtB7w95uV8l+0tyjWrHX2Ro8vhBLD3MC2RvU0E4ktqR1BL19wLydivslnPbez3GQK2zsvUrHX49P8fPxFVz6w/5AxsluW4o31RUkTTtvyAbPMJTUB7MNdlqD0dKYOQ2hJpkDovXosdWEulG3HfszI5egU9UdT4me1BgPnnLz7mNX9+QDM7hQm88RkZN13xXBGG+GKG4j83JyAADERL7qQ==#Intent;scheme=myapp;package=com.arix.player;end&v=1795170671",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/09/picsart_26-09-06_15-07-14-4253052859009341752146.jpg",
+    "sourceOrder": 71,
+    "defaultSourceOrder": 71
+  },
+  {
+    "id": "gen_86",
+    "name": "الكاس 1",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=L88QO6H5LgJLjWT4oe1aEnL9vQJ0/o1FAdtiPn5GK46h0505FTbXxlhNzivz9HdlF4ifYmjGB09pcLF/Wwe8h9O1OHO/TVA0UPNdgbckfxxPYLqd0UJNeMf3CwjRxO27IQxwfHA4PBdaVjSqutIswHd3mmK/vzowVPFJ5ezUufSVtx7sVfhTdY61sZpCAaHIVsGk5M889vTsJmiElFk8GHAXpimpA4ORy+ENlzb5k1vQhUMBkxekuXQQSSiPIg5AClqoNyTCZ6JJucFGllQrlPyiUDZKpx3neeW3JRhC0bB7ZYOd+hpDt2UlxTZA7Jrr#Intent;scheme=myapp;package=com.arix.player;end&v=1793012508",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/sport_logos/sp_1790501792_586.jpg",
+    "sourceOrder": 72,
+    "defaultSourceOrder": 72
+  },
+  {
+    "id": "gen_93",
+    "name": "الكاس 2",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=uUcD21d1B9pR9YWgb23bu79hWdMvKVe44gl3PTEHfaVM9fJKZgXWcrSGRIG6l5keXRZU/2z1qadBBYUX5b/8Zvb/rfh8DtHkHi0BAy+MSmj0HBT077fwZiliqKXv4M/uM7cLtMxlYUtVclyl01EOMcc/y/erKc/LvxwG61yL9tqDdPCkrMBN6BMUK67AUvuey8yijdfuVMiVrnDe4ExnY+dtFA+alSlm7oAQOuq8K3FMmk0uDd0AmU8A6yRkOLHjwpm1rTvT4d2YAl2OBQaLj09FjqerjOtONuDMchpPjX8=#Intent;scheme=myapp;package=com.arix.player;end&v=1793012524",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/sport_logos/sp_1790538012_262.jpg",
+    "sourceOrder": 73,
+    "defaultSourceOrder": 73
+  },
+  {
+    "id": "gen_94",
+    "name": "الكاس 3",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=L88QO6H5LgJLjWT4oe1aErZiIOQJbg4OJQKZ4Cybntqh0505FTbXxlhNzivz9HdlF4ifYmjGB09pcLF/Wwe8h3OYtZwLlkhgaZpRz3ivoCbuHwsdsgUEXMb9CkC3TNWVA1J3vCMpQheyDcjkGGPAM9h75VRqeNMJP82K0+hUUHd7M0jRC2/h4VFYpbAVx7Bu0AlKiARC4ONGPc9z5ohZ1aZYI9u+jGKCCEPc61HKsmvDJ75H4OAvhTJEr+iTVhfaGS1ExxeQWopbtkN/5RyeiX+40fzH1XO4Agh19SK9CnBwjv+xU9v7JPv8y7z5CkQw#Intent;scheme=myapp;package=com.arix.player;end&v=1793012572",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/sport_logos/sp_1790538068_319.jpg",
+    "sourceOrder": 74,
+    "defaultSourceOrder": 74
+  },
+  {
+    "id": "gen_102",
+    "name": "ستارز سبورت 1",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=VB6gjBhf11Lehn7o61BqKbKdI7VDo+uh1V9d/8+foFI8+sLpzAVwMpQuXjq2R8iBhmfz22ffhSSUwi/aGSbhDl9qYY3dfs1I/imogm6tNVNvV3ysjz+vqcmTXfgR6xu3adYjulfIImqWurPZViJpSApOByOOI6GypqBgJdCnjz854i62AQPpOvyeOyo8+R/hZVkMUooGrimePdzVh+H46/8ZO3vnVjR/wd19K88UiUHLYyP5t6n022SkUjUVM0gdTesB+LIgVSkG7QQ9DnkRN3+40fzH1XO4Agh19SK9CnBwjv+xU9v7JPv8y7z5CkQw#Intent;scheme=myapp;package=com.arix.player;end&v=1795170217",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/sport_logos/sp_1792792846_312.jpg",
+    "sourceOrder": 75,
+    "defaultSourceOrder": 75
+  },
+  {
+    "id": "gen_104",
+    "name": "ثمانية",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=phkOznyB8NXhTjL40fqXh3w7qrq4je0XlF2bDOHjlmn43IadfknrpLpSu7ZUwHQg2COXtgR6xNKQWcSRy/8qGa1UOg+eN5fqaQw5hasjWRPBBrIzhkVfZ45eX0ema2ZElHO4Gp668hvtplxRqgk6Ao7hL0ZRR7BDdSvSXzIhP/hyEIyccXD1EFALFQhhdZdm2ofRnWLY4whUGAowVRbu4Nq+3VJ9K+19k40JweJf7POyfpeK4F13OFdrFNkN9/gDVhE535UxyqOM+xUGhCuSwWhv7WAvahhojoFzoSCO17osIZpyWSXIK4m/ziolvSktQSqzKlI66LVerWXpagUArIU451HTrjZ5qCUHg1oUhPjL/KeFLpt3Xzd/9KMe0ZolpxuZ1QgSRjuDfnREe+S858+N8uShVgMgRfEbxhCsZlI=#Intent;scheme=myapp;package=com.arix.player;end&v=1793012694",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/sport_logos/sp_1792793235_967.jpg",
+    "sourceOrder": 76,
+    "defaultSourceOrder": 76
+  },
+  {
+    "id": "gen_105",
+    "name": "ثمانية 2",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=phkOznyB8NXhTjL40fqXh9R78tmmRA0sQPJcjVDj5r/43IadfknrpLpSu7ZUwHQg2COXtgR6xNKQWcSRy/8qGa1UOg+eN5fqaQw5hasjWROzIv0ej6U2q+/7LkOsGmOulHO4Gp668hvtplxRqgk6Ao7hL0ZRR7BDdSvSXzIhP/hyEIyccXD1EFALFQhhdZdm2ofRnWLY4whUGAowVRbu4AyPxXBdeYcuuE8d7UWebjWCdtW9W1wVOtXGFEFvpNVdqmcJWDaDTiOUPXrMOmykHXHHJEsPudWCPVuF1XV0rAmZDmjZ4cfX4ql/+GxweZY2QSqzKlI66LVerWXpagUArIU451HTrjZ5qCUHg1oUhPi6RsqZcDQUAn3QIDL1g1sipxuZ1QgSRjuDfnREe+S858+N8uShVgMgRfEbxhCsZlI=#Intent;scheme=myapp;package=com.arix.player;end&v=1793012708",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/sport_logos/sp_1792793369_814.jpg",
+    "sourceOrder": 77,
+    "defaultSourceOrder": 77
+  },
+  {
+    "id": "gen_106",
+    "name": "ثمانية 3",
+    "category": "sport",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=phkOznyB8NXhTjL40fqXh3ZHzvt5OFXl4TKCQG3YEZf43IadfknrpLpSu7ZUwHQg2COXtgR6xNKQWcSRy/8qGa1UOg+eN5fqaQw5hasjWROnR0wxA9zg4CLXXuFoUBCHlHO4Gp668hvtplxRqgk6Ao7hL0ZRR7BDdSvSXzIhP/hyEIyccXD1EFALFQhhdZdm2ofRnWLY4whUGAowVRbu4AyLIjefZZ7/hu4IWuwKCSPn8tk3tZhbI+1waqTyMBrR4bs998z7/CC3WewOYMkrKdi9CcO2VJDYbDfBfmnUOzk0cvBkIt8KgvU4BkrIl+48QSqzKlI66LVerWXpagUArIU451HTrjZ5qCUHg1oUhPgOiqibIEX2pvNCaJt7zjBmpxuZ1QgSRjuDfnREe+S858+N8uShVgMgRfEbxhCsZlI=#Intent;scheme=myapp;package=com.arix.player;end&v=1793012738",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/sport_logos/sp_1792793482_596.jpg",
+    "sourceOrder": 78,
+    "defaultSourceOrder": 78
+  },
+  {
+    "id": "gen_79",
+    "name": "TRT3",
+    "category": "sport",
+    "streamUrl": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8?v=1793011004",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet1.wordpress.com/wp-content/uploads/2026/06/picsart_26-06-13_20-41-13-1605972214672196856672.jpg",
+    "sourceOrder": 79,
+    "defaultSourceOrder": 79
+  },
+  {
+    "id": "gen_124",
+    "name": "mbc بوليود",
+    "category": "monoat",
+    "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8?v=1793142633",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1793142633_592.jpg",
+    "sourceOrder": 80,
+    "defaultSourceOrder": 80
+  },
+  {
+    "id": "gen_125",
+    "name": "اليمن اليوم",
+    "category": "monoat",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=00e1JMMF4C+jvbkf5Vqb2GmUHqhaOaO1U0hfcYOVEWSh0505FTbXxlhNzivz9HdlcGZZvQUo6s7EvGKQWcMODbf1F5zAzygaw0/2nquBE/QJBK8P5ObEFKJwrAwovtBPDR2uKYR71LBygPHn7cGk+SaM67372+KEFldWNqbDXm8bQk65F/ywgFe8qyC4CZ8/095yINFF+KF1gAz0XeVXWH2Qlw++94/Ap7bfZZYMWDn+egueToz4/XMp5JSc5dJlu/638ovFUxAMhsaGL0R5dI1f35AMzuFCbzxGRk3XfFcEYb4YobiPzcnIAAMREvup#Intent;scheme=myapp;package=com.arix.player;end&v=1793142876",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1793142776_168.jpg",
+    "sourceOrder": 81,
+    "defaultSourceOrder": 81
+  },
+  {
+    "id": "gen_126",
+    "name": "mbc الثقافية",
+    "category": "monoat",
+    "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8?v=1793143066",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1793143066_328.png",
+    "sourceOrder": 82,
+    "defaultSourceOrder": 82
+  },
+  {
+    "id": "gen_132",
+    "name": "المسيرة مباشر",
+    "category": "news",
+    "streamUrl": "https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8?v=1793144378",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1793144378_788.jpg",
+    "sourceOrder": 86,
+    "defaultSourceOrder": 86
+  },
+  {
+    "id": "gen_133",
+    "name": "قناة دبي",
+    "category": "monoat",
+    "streamUrl": "http://185.9.2.18/chid_139/index.m3u8?v=1793144592",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1793144592_409.jpg",
+    "sourceOrder": 87,
+    "defaultSourceOrder": 87
+  },
+  {
+    "id": "gen_142",
+    "name": "ريال مدريد",
+    "category": "sport",
+    "streamUrl": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8?v=1793181923",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1793181923_475.jpg",
+    "sourceOrder": 89,
+    "defaultSourceOrder": 89
+  },
+  {
+    "id": "gen_154",
+    "name": "راديو الشرق",
+    "category": "monoat",
+    "streamUrl": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8?v=1794236867",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794236867_604.jpg",
+    "sourceOrder": 99,
+    "defaultSourceOrder": 99
+  },
+  {
+    "id": "gen_155",
+    "name": "+BIGTIME",
+    "category": "monoat",
+    "streamUrl": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8?v=1794237112",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794237057_308.jpg",
+    "sourceOrder": 100,
+    "defaultSourceOrder": 100
+  },
+  {
+    "id": "gen_156",
+    "name": "4teen وثائقي",
+    "category": "monoat",
+    "streamUrl": "https://ch14.tv/live/ch4teendoc/playlist.m3u8?v=1794237321",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794237321_147.png",
+    "sourceOrder": 101,
+    "defaultSourceOrder": 101
+  },
+  {
+    "id": "gen_157",
+    "name": "الاردني دراما",
+    "category": "aflam",
+    "streamUrl": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8?v=1795168005",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794237549_936.jpg",
+    "sourceOrder": 102,
+    "defaultSourceOrder": 102
+  },
+  {
+    "id": "gen_158",
+    "name": "الاردني كوميديا",
+    "category": "monoat",
+    "streamUrl": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8?v=1794237618",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794237618_168.jpg",
+    "sourceOrder": 103,
+    "defaultSourceOrder": 103
+  },
+  {
+    "id": "gen_159",
+    "name": "الاردني ارشيف",
+    "category": "monoat",
+    "streamUrl": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8?v=1794237694",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794237694_603.jpg",
+    "sourceOrder": 104,
+    "defaultSourceOrder": 104
+  },
+  {
+    "id": "gen_160",
+    "name": "الاردني اغاني",
+    "category": "monoat",
+    "streamUrl": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8?v=1794237760",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794237760_798.jpg",
+    "sourceOrder": 105,
+    "defaultSourceOrder": 105
+  },
+  {
+    "id": "gen_161",
+    "name": "الاردني مطبخ",
+    "category": "monoat",
+    "streamUrl": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8?v=1794237833",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794237833_807.jpg",
+    "sourceOrder": 106,
+    "defaultSourceOrder": 106
+  },
+  {
+    "id": "gen_163",
+    "name": "mfm",
+    "category": "monoat",
+    "streamUrl": "https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8?v=1794240257",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794240257_159.jpg",
+    "sourceOrder": 107,
+    "defaultSourceOrder": 107
+  },
+  {
+    "id": "gen_164",
+    "name": "طرب",
+    "category": "monoat",
+    "streamUrl": "https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8?v=1794240847",
+    "externalUrl": "",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794240847_685.jpg",
+    "sourceOrder": 108,
+    "defaultSourceOrder": 108
+  },
+  {
+    "id": "gen_165",
+    "name": "bein movies1",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=c/NajpsEsvqjHSuAq3hnl9MzYa21k/FBQr64HPnvGe/lX4rwX2r4jqfOxOrNidjNHlF2YayWQeOQEIHdWLA8+79qBsUojka1S4xOzgzlOTzn9N6bi6tul9enzFTi9knvbz7BFq/pmUFiv3Nu7b9OMwhkfdr36/tOSQn4w66Eg/3Go1N2uyNY4BFyKrUOYO/dsk/M8TxBz0swA2F9YgSVf01p8sKcyCRgiXqJV2Ur+IoYhoEl3mBrvMxL0wM9rMUfUp/Lei9nXwVyC7mT/Sr1YsxkwkpMpCYUDFxUDcbOBi3pVV/fy18l9XA7z3cpCSJY#Intent;scheme=myapp;package=com.arix.player;end&v=1795106242",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1794387985_190.jpg",
+    "sourceOrder": 109,
+    "defaultSourceOrder": 109
+  },
+  {
+    "id": "gen_166",
+    "name": "ستار اكشن",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=VB6gjBhf11Lehn7o61BqKeG/AIE6/dl5032BBrc21B2i7GUd18HFmCOGcaIslb8fh15H2tolyqg04njkLAhJblZ36i7ZtgR4CWMkgu8KyP6O4S9GUUewQ3Ur0l8yIT/4chCMnHFw9RBQCxUIYXWXZtqH0Z1i2OMIVBgKMFUW7uCcyCoW1EL8VsomNP/ehbmEFoH420pvG51MQ5m/Cw0dWyStbSCH0nPkW5zuhiSuA6+25JXURp6G3QvYuRycejiNxOd0oW40zm9q1shbVYUGTmdly3RHcgVxv6YcbbX01dI=#Intent;scheme=myapp;package=com.arix.player;end&v=1795109893",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795109893_895.png",
+    "sourceOrder": 110,
+    "defaultSourceOrder": 110
+  },
+  {
+    "id": "gen_167",
+    "name": "MBC MAX",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=F6w2OYBm8/CADkTPUH0dgfKkS7lPUGym8PtYuO9QWip+l6wkOv6NpZHf2ancUjuc5rI02kuFhGM7rNLB3gqwN4lY7Q7GtHDCLiFWy54ROmoDUne8IylCF7INyOQYY8Az2HvlVGp40wk/zYrT6FRQd3szSNELb+HhUVilsBXHsG7QCUqIBELg40Y9z3PmiFnVplgj276MYoIIQ9zrUcqya/TqG825LFo5K4kMArj+yAZkITXU5f2bOmqi3WQ5nlWJ5+N11bsyJ8BmZVhTR9p9fA==#Intent;scheme=myapp;package=com.arix.player;end&v=1795116164",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795116164_686.jpg",
+    "sourceOrder": 111,
+    "defaultSourceOrder": 111
+  },
+  {
+    "id": "gen_168",
+    "name": "MBC 2",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=0HzAkGMlUJHi2f8ejjk6+aHTnTkVNtfGWE3OK/P0d2V783fMOUBBHWPYPOTcd1eqdPNxV224BDgx2AlpnzKqwk9gup3RQk14x/cLCNHE7bshDHB8cDg8F1pWNKq60izAd3eaYr+/OjBU8Unl7NS59JW3HuxV+FN1jrWxmkIBochWwaTkzzz29OwmaISUWTwYcBemKakDg5HL4Q2XNvmTW16ZyxVjnm1PaBGcsesvI6v8olA2Sqcd53nltyUYQtGwe2WDnfoaQ7dlJcU2QOya6w==#Intent;scheme=myapp;package=com.arix.player;end&v=1795116338",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795116338_301.jpg",
+    "sourceOrder": 112,
+    "defaultSourceOrder": 112
+  },
+  {
+    "id": "gen_169",
+    "name": "MBC PRIME",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=zM+sccuwXsieGjmDIqWhkDFvRFZqSX0WSlq5Z+t2PbNKawNgbtoeHlgPhITGP1tv/nuarQJPOH88AkCCDQKe49QiJbtK+4CZ592aYaQ2/z1kaPL4QSw9zAtkb1NBOJLakdQS9fcC8nYr7JZz23s9xkCts7L1Kx1+PT/Hz8RVc+sP+QMbJbluKN9UVJE07b8gGzzCU1AezDXZag9HSmDkNtkvWTR4uHwXGUqEF+TnOFbCmbWtO9Ph3ZgCXY4FBouPT0WOp6uM60424MxyGk+Nfw==#Intent;scheme=myapp;package=com.arix.player;end&v=1795116721",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795116721_410.jpg",
+    "sourceOrder": 113,
+    "defaultSourceOrder": 113
+  },
+  {
+    "id": "gen_170",
+    "name": "MBC رعب",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=zkkG0IJxJiiz/07PSsxZa+DA6G+1+hulPKADsjsRJJzJdai6OCWn7GPhEYXurhIAG86wwSS7FUYHGRvo5HRrinkI4M75vumQfI4PWKDb7ai9zkCwRZHIs33ClD2iVCBG7E8VHiuI2WSMf4EDL2B7a2wt5IBR2ELyhGCwZ+L15LNNoHmCGwiygWrYlMDwmCP91EnMszBLxvhdR4Qgo0Wr6nwYlujLB8xw+LrniY0QLIBBTCuNH7m7anV9rrjcRjJFNjKNiHKZBaFcfVU3ippMvw==#Intent;scheme=myapp;package=com.arix.player;end&v=1795117006",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795117006_301.jpg",
+    "sourceOrder": 114,
+    "defaultSourceOrder": 114
+  },
+  {
+    "id": "gen_171",
+    "name": "ديزني بالعربي",
+    "category": "kids",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=L88QO6H5LgJLjWT4oe1aEpKHfF7EoR3wijlIoueZsaii7GUd18HFmCOGcaIslb8fh15H2tolyqg04njkLAhJbosqOlMJtOPHtr+HJ8H4/6eO4S9GUUewQ3Ur0l8yIT/4chCMnHFw9RBQCxUIYXWXZtqH0Z1i2OMIVBgKMFUW7uCcyCoW1EL8VsomNP/ehbmEFoH420pvG51MQ5m/Cw0dW0OTRfD9ItACj5Mus5L/8xun2tMoF3NgaxWF2nFae8bwxOd0oW40zm9q1shbVYUGTmdly3RHcgVxv6YcbbX01dI=#Intent;scheme=myapp;package=com.arix.player;end&v=1795124415",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795124415_718.jpg",
+    "sourceOrder": 115,
+    "defaultSourceOrder": 115
+  },
+  {
+    "id": "gen_172",
+    "name": "نوفا سينما",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=WRXG+TV9Y8QOgLKIjDCKOktMRqtJvs/Lp6qdV0rexfHlX4rwX2r4jqfOxOrNidjNHlF2YayWQeOQEIHdWLA8+0/sOxaeNBxoEany0Cw1E/rn9N6bi6tul9enzFTi9knvbz7BFq/pmUFiv3Nu7b9OMwhkfdr36/tOSQn4w66Eg/3Go1N2uyNY4BFyKrUOYO/dsk/M8TxBz0swA2F9YgSVf01p8sKcyCRgiXqJV2Ur+IrcCIZZ+KL267SvDr1HIjfi9VqyTucn1rgCXJyhUuLhvMxkwkpMpCYUDFxUDcbOBi3pVV/fy18l9XA7z3cpCSJY#Intent;scheme=myapp;package=com.arix.player;end&v=1795124602",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795124602_539.jpg",
+    "sourceOrder": 116,
+    "defaultSourceOrder": 116
+  },
+  {
+    "id": "gen_173",
+    "name": "نوفا اطفال",
+    "category": "kids",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=WRXG+TV9Y8QOgLKIjDCKOmWfyxq4fsz4qPl0As77eb/lX4rwX2r4jqfOxOrNidjNHlF2YayWQeOQEIHdWLA8+0a2e7vEVW0VEnNwdeNf9lf33HFxWw3t1vyidM07r00kc4o33Sdj8tOLiC0Y4QBtRRd5njtUuzvzze5lqpN8RZXpBlgYakKbV0lWTDDsLttMQSqzKlI66LVerWXpagUArNghwLBvm0qWh1OHgisAWrPqNLpuZJVWJ1Ps3ITa9di6/8SsdHB0+e0oQlQ/TF45TcUbS97elLOlo09cX57KdT2uK04OcQC7wVgQMs1IrMRJ#Intent;scheme=myapp;package=com.arix.player;end&v=1795124742",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795124742_241.jpg",
+    "sourceOrder": 117,
+    "defaultSourceOrder": 117
+  },
+  {
+    "id": "gen_174",
+    "name": "نوفا رعب",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=WRXG+TV9Y8QOgLKIjDCKOuCRUeJXVAj8Ik1pGU8Dx+1RDQtlP1mnxjVOh+23JttczxWq+2uEDTOec+MwTFI3CzXSU9JUdTtCjFdNGmnjGx8qGcaANDtHNMqfLjWZQCSMW4d1BqFcll/IP1X7Gn7y8OskmqmjoK0QWD3pHN31aZR8ecQswNLk3KDcwdwHMcAdG5lofn7ybMdXLO/gx4Sc3GrgdXyrn/JWceVOSD0aD9RVA48LUDpWbZElSnlVDrWuZCE11OX9mzpqot1kOZ5ViefjddW7MifAZmVYU0fafXw=#Intent;scheme=myapp;package=com.arix.player;end&v=1795125025",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795125025_662.jpg",
+    "sourceOrder": 118,
+    "defaultSourceOrder": 118
+  },
+  {
+    "id": "gen_175",
+    "name": "ART افلام",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=NNF/kKWpEGL5R24Nugrbr+Gbuc9z4MYBDjbwGPceHwdkCOcI4aAQqtCgED5I+5TFnVVyuO8/R7ClBb+M4lFbCIrUx/ZperOy7bgyresCc7acAryDVvxAweCccMD8fZuVfeqXaD59LY3swuXd+1CbmsYR1wdibFijNuUuA0vbFNaf3DBJl0ropg7EAtjDJl3LsRVafyL5wn63jXzg/Fd5rwws/bp0wYrRgb7rzyaYlJm+2bW38RjYTIGKvTKdNUk3f7jR/MfVc7gCCHX1Ir0KcHCO/7FT2/sk+/zLvPkKRDA=#Intent;scheme=myapp;package=com.arix.player;end&v=1795125474",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795125474_783.jpg",
+    "sourceOrder": 119,
+    "defaultSourceOrder": 119
+  },
+  {
+    "id": "gen_176",
+    "name": "ART سينما",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=fg5IAz3q+krcyRWfUG/aLl3tDhivEY2PZc2fLBq325VkCOcI4aAQqtCgED5I+5TFnVVyuO8/R7ClBb+M4lFbCDDyUVGg+zikGwpOgNAAJcmcAryDVvxAweCccMD8fZuVfeqXaD59LY3swuXd+1CbmsYR1wdibFijNuUuA0vbFNaf3DBJl0ropg7EAtjDJl3LsRVafyL5wn63jXzg/Fd5rwws/bp0wYrRgb7rzyaYlJlh6iZCcPa4V8geNct723Bqf7jR/MfVc7gCCHX1Ir0KcHCO/7FT2/sk+/zLvPkKRDA=#Intent;scheme=myapp;package=com.arix.player;end&v=1795125533",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795125533_710.jpg",
+    "sourceOrder": 120,
+    "defaultSourceOrder": 120
+  },
+  {
+    "id": "gen_177",
+    "name": "ART حكايات",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=/DvQj++v2MTpFK7Lgh6YFIXWPfbQQBjIkRIiRJiZSsih0505FTbXxlhNzivz9Hdle/N3zDlAQR1j2Dzk3HdXqlPcmM+c/hdgC+kzIe2lIrxPYLqd0UJNeMf3CwjRxO27IQxwfHA4PBdaVjSqutIswHd3mmK/vzowVPFJ5ezUufSVtx7sVfhTdY61sZpCAaHIVsGk5M889vTsJmiElFk8GHAXpimpA4ORy+ENlzb5k1u3gooJq3vhNY7A/sWEb6Hkc2yWzWpKkSEUycO630JrivyiUDZKpx3neeW3JRhC0bB7ZYOd+hpDt2UlxTZA7Jrr#Intent;scheme=myapp;package=com.arix.player;end&v=1795127886",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795125597_177.jpg",
+    "sourceOrder": 121,
+    "defaultSourceOrder": 121
+  },
+  {
+    "id": "gen_183",
+    "name": "ART سوريا",
+    "category": "monoat",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=/DvQj++v2MTpFK7Lgh6YFC9hF86ICUagPqoIMdb1XVglBFaV8BJsZV+I6BpzfOEBqTlPzmgn9WyxmtA1WN459l3slye8TUqOCTFBtJPAASJ97+p+5WUT/QOUFsP/8RFeKTe5A5gW98uWnZ8rnUstpqcQNj/bViAHXsuX+LsYJb5bb+P6Er4h8cXhUec6lRwMMl3mztRuQQG6NXsfq3rLbXiJ7Ezs7cNuOKfJllxdEa/EO82v4rokpir93vRu5IrUkYBMDf2ClW2jWTFqPL23mvMxuiZNxs6CIL8wmdAm92ZkITXU5f2bOmqi3WQ5nlWJ5+N11bsyJ8BmZVhTR9p9fA==#Intent;scheme=myapp;package=com.arix.player;end&v=1795163077",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795163077_401.jpg",
+    "sourceOrder": 122,
+    "defaultSourceOrder": 122
+  },
+  {
+    "id": "gen_178",
+    "name": "شاهد كرتون",
+    "category": "kids",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=+GzBwccGBWJKg/2kPCWSxf3VgbTN6YpBkmZrOvjscwnlX4rwX2r4jqfOxOrNidjNHlF2YayWQeOQEIHdWLA8++YfRdeU4wEQZSckcOuT2jz33HFxWw3t1vyidM07r00kc4o33Sdj8tOLiC0Y4QBtRRd5njtUuzvzze5lqpN8RZXpBlgYakKbV0lWTDDsLttMQSqzKlI66LVerWXpagUArIU451HTrjZ5qCUHg1oUhPjUinLoRALlNPqH1VefD0Nv3Drw4oBpCSv6H0gR65Ap8cUbS97elLOlo09cX57KdT2uK04OcQC7wVgQMs1IrMRJ#Intent;scheme=myapp;package=com.arix.player;end&v=1795127862",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795125799_972.jpg",
+    "sourceOrder": 123,
+    "defaultSourceOrder": 123
+  },
+  {
+    "id": "gen_179",
+    "name": "توب موفيز",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=JrkZWLXKIylcrJKCNwSCLyHoyDs8DVtv+nbiHxP6LSWi7GUd18HFmCOGcaIslb8fh15H2tolyqg04njkLAhJbi+MhxommhG5R75wNObiay8hzdD059mUbqqT5TfXQbTT+JfYDyNkh1BBMagQ/AjSaRYym+Xg4VecrJNEu7sddepdrm2ycdNbLVncGpyYKI0pNy8xGTmmNF/gGOptiUPa/JkIIKO2GYEPgKCgeK17DrhXAvYjN5XMmAdJrxTCZbXtwpm1rTvT4d2YAl2OBQaLj09FjqerjOtONuDMchpPjX8=#Intent;scheme=myapp;package=com.arix.player;end&v=1795126043",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795126043_482.jpg",
+    "sourceOrder": 124,
+    "defaultSourceOrder": 124
+  },
+  {
+    "id": "gen_180",
+    "name": "شوف ماكس",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=OcuDdSe4NWWipTvk+H5LPbSIwQAk5AnVNA/oK78iJTVRDQtlP1mnxjVOh+23JttczxWq+2uEDTOec+MwTFI3C331yKZCkzhBLGSf4l6QgTacAryDVvxAweCccMD8fZuVfeqXaD59LY3swuXd+1CbmsYR1wdibFijNuUuA0vbFNaf3DBJl0ropg7EAtjDJl3LsRVafyL5wn63jXzg/Fd5r0VtMQJtAQ4XmODn/ImBECqeuD2ra684ElirCPixiEsuW2vmuckYmrUwFypoCgHXICMwcE38uB8EP1tjwXuxNqg=#Intent;scheme=myapp;package=com.arix.player;end&v=1795126314",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795126314_870.jpg",
+    "sourceOrder": 125,
+    "defaultSourceOrder": 125
+  },
+  {
+    "id": "gen_181",
+    "name": "OSN ياهلا",
+    "category": "monoat",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=DrZL9AHyukh8U07bmSA9kfiYZMQICMw2UeaqXV4bi8XlX4rwX2r4jqfOxOrNidjNHlF2YayWQeOQEIHdWLA8+2aGT0PtvgoU9D/hejj8Mz/n9N6bi6tul9enzFTi9knvbz7BFq/pmUFiv3Nu7b9OMwhkfdr36/tOSQn4w66Eg/3Go1N2uyNY4BFyKrUOYO/dsk/M8TxBz0swA2F9YgSVf01p8sKcyCRgiXqJV2Ur+IrqoGQfGZt5mNmZ8+gZz1J4SSl/jsPAkOdAIKDb7oBaA8xkwkpMpCYUDFxUDcbOBi3pVV/fy18l9XA7z3cpCSJY#Intent;scheme=myapp;package=com.arix.player;end&v=1795127269",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795127269_942.jpg",
+    "sourceOrder": 126,
+    "defaultSourceOrder": 126
+  },
+  {
+    "id": "gen_182",
+    "name": "واتش موفيز",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=4WlvxvR5sGPxmO7lE2omGoVecvgyGWIN9Eg3VKsoooLlX4rwX2r4jqfOxOrNidjNHlF2YayWQeOQEIHdWLA8+8iwx9yxQSFS9/107H4TaU/n9N6bi6tul9enzFTi9knvbz7BFq/pmUFiv3Nu7b9OMwhkfdr36/tOSQn4w66Eg/3Go1N2uyNY4BFyKrUOYO/dsk/M8TxBz0swA2F9YgSVf01p8sKcyCRgiXqJV2Ur+IredV1lNH5CN0Tj1exKfph/imYcSiykIqLn9ypRSogSpMxkwkpMpCYUDFxUDcbOBi3pVV/fy18l9XA7z3cpCSJY#Intent;scheme=myapp;package=com.arix.player;end&v=1795127582",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795127582_522.jpg",
+    "sourceOrder": 127,
+    "defaultSourceOrder": 127
+  },
+  {
+    "id": "gen_184",
+    "name": "فتافيت",
+    "category": "monoat",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=5HsAM0k1GXaygFYYRkt9m/qZ/wvlhEIPb0k1+Oj7C9nEPLWP/sI7hmhUNwLpFJlF1aK0ZD7+S2tTYvQIT5X5evNe5c4XQRLv9srwXhIvfi70HBT077fwZiliqKXv4M/uM7cLtMxlYUtVclyl01EOMcc/y/erKc/LvxwG61yL9tqDdPCkrMBN6BMUK67AUvuey8yijdfuVMiVrnDe4ExnY0gFSV4rpmx2wJ8kfkoBACCMKYd6ixcxey/WsKadij86TFd8jDnPSyKu0gtXTe07lBkJnIFv3Xtc9n2XZ8L9R9s=#Intent;scheme=myapp;package=com.arix.player;end&v=1795168519",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795168519_494.jpg",
+    "sourceOrder": 128,
+    "defaultSourceOrder": 128
+  },
+  {
+    "id": "gen_185",
+    "name": "OSN اكشن",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=DrZL9AHyukh8U07bmSA9kascmqV2EdoOYF/mYd57eHmi7GUd18HFmCOGcaIslb8fh15H2tolyqg04njkLAhJbskwAOjNYfwVBf5eKirE8c+O4S9GUUewQ3Ur0l8yIT/4chCMnHFw9RBQCxUIYXWXZtqH0Z1i2OMIVBgKMFUW7uCcyCoW1EL8VsomNP/ehbmEFoH420pvG51MQ5m/Cw0dWwuiFJcuOrLNc0qZhJ19fwwxxnC9RG0gRZd+lhy5v093xOd0oW40zm9q1shbVYUGTmdly3RHcgVxv6YcbbX01dI=#Intent;scheme=myapp;package=com.arix.player;end&v=1795168891",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795168891_812.png",
+    "sourceOrder": 129,
+    "defaultSourceOrder": 129
+  },
+  {
+    "id": "gen_186",
+    "name": "نيكلودين",
+    "category": "kids",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=CuJR3yxxNpJZf8mxF9PxuDSWdw5Nv0Qzr3knQVd+TDd+IRcrIB+VibEaK6CU8rhZOE1Ql0e3E4h2N4G7ky0SaXHe+1hy7lNmuZ4bjnAn+5khzdD059mUbqqT5TfXQbTT+JfYDyNkh1BBMagQ/AjSaRYym+Xg4VecrJNEu7sddepdrm2ycdNbLVncGpyYKI0pNy8xGTmmNF/gGOptiUPa/M/BxuLp+bwlVE/ZYz2CH87SaocMfe/05BJl+n1NCwgHpxuZ1QgSRjuDfnREe+S858+N8uShVgMgRfEbxhCsZlI=#Intent;scheme=myapp;package=com.arix.player;end&v=1795169072",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795169072_322.png",
+    "sourceOrder": 130,
+    "defaultSourceOrder": 130
+  },
+  {
+    "id": "gen_187",
+    "name": "ماجيستك فانتازيا",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=7/FlXQl9sT+ywHfSwvdpbVDT5K9MXB2n8wrFRhXT558dAiC7rf6neoAy7l+6DfSsrGd9t/8Hnen/Aod9eNVe4YeU2XlnL6jGmi5rZ5YDIGdUnDbzDpKv/4KdZLsH5tXDadYjulfIImqWurPZViJpSApOByOOI6GypqBgJdCnjz854i62AQPpOvyeOyo8+R/hZVkMUooGrimePdzVh+H46/8ZO3vnVjR/wd19K88UiUFBC8VdDRyiASiOWgZ+EcE70Sv9MKCQMz+6a5eu4VAnGrvFEJVrzXTTo9QZkKTDJgijd8W5C8mfEH5M+gj7rGhY#Intent;scheme=myapp;package=com.arix.player;end&v=1795169323",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795169323_181.jpg",
+    "sourceOrder": 131,
+    "defaultSourceOrder": 131
+  },
+  {
+    "id": "gen_188",
+    "name": "ماجيستك اكشن",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=7/FlXQl9sT+ywHfSwvdpbSvn8jEl/A0zY1/ucPGeZS33f6Ij0fTpdL3OEBYzzvxY9B5viXLE4O5h29ohBcUJQVE1WGzxeAkW+CIO/a2q2cSSGTERFvLumRpmVcNoJK5GKhnGgDQ7RzTKny41mUAkjFuHdQahXJZfyD9V+xp+8vDrJJqpo6CtEFg96Rzd9WmUfHnELMDS5Nyg3MHcBzHAHRuZaH5+8mzHVyzv4MeEnNyeQApyBCEE6csJ7zvagXdW2NDA8eHxPx/i1RjNjQCsXGCued6DifA+MtojN7KFLxDMZMJKTKQmFAxcVA3GzgYt6VVf38tfJfVwO893KQkiWA==#Intent;scheme=myapp;package=com.arix.player;end&v=1795169442",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795169442_418.jpg",
+    "sourceOrder": 132,
+    "defaultSourceOrder": 132
+  },
+  {
+    "id": "gen_189",
+    "name": "ماجيستك سينما",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=7/FlXQl9sT+ywHfSwvdpbZnkOotT96El2TdmIcS0nPpzEHr84b7zMp8vwQSRKpZTNeopJG4dYZSEXtLHWHvliyXMUDrQ/bHVgxSnyrHfJ8WI6z8An0lwzqzDSgNFYSEajuEvRlFHsEN1K9JfMiE/+HIQjJxxcPUQUAsVCGF1l2bah9GdYtjjCFQYCjBVFu7gnMgqFtRC/FbKJjT/3oW5hBaB+NtKbxudTEOZvwsNHVtweQVB0q80jdtzvotBVyykUFwv2LcUBN95oePVODDuF9IHokWwBwN2u4LNIUGL2eT8olA2Sqcd53nltyUYQtGwe2WDnfoaQ7dlJcU2QOya6w==#Intent;scheme=myapp;package=com.arix.player;end&v=1795169573",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795169573_155.jpg",
+    "sourceOrder": 133,
+    "defaultSourceOrder": 133
+  },
+  {
+    "id": "gen_190",
+    "name": "ماجيستك افلام",
+    "category": "aflam",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=7/FlXQl9sT+ywHfSwvdpbZ66IqhbjTmT9osgZd3EVCuviE5Yrb/z82wJgrzN9FaBNeopJG4dYZSEXtLHWHvliyXMUDrQ/bHVgxSnyrHfJ8XZB9uebV4s7QzeojMCucPWjuEvRlFHsEN1K9JfMiE/+HIQjJxxcPUQUAsVCGF1l2bah9GdYtjjCFQYCjBVFu7gnMgqFtRC/FbKJjT/3oW5hBaB+NtKbxudTEOZvwsNHVtweQVB0q80jdtzvotBVyykTn4PDqx6qGvW4ju4U3rfffNjYb9Dym1ZA+f82upt6yT8olA2Sqcd53nltyUYQtGwe2WDnfoaQ7dlJcU2QOya6w==#Intent;scheme=myapp;package=com.arix.player;end&v=1795169669",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795169669_467.jpg",
+    "sourceOrder": 134,
+    "defaultSourceOrder": 134
+  },
+  {
+    "id": "gen_191",
+    "name": "ماجيستك كيدز",
+    "category": "kids",
+    "streamUrl": "",
+    "externalUrl": "intent://video?json=7/FlXQl9sT+ywHfSwvdpbWEMP2IwNUdC+0VVTbILbRjmyBkPOaei+2Pw2VFM48N5fpesJDr+jaWR39mp3FI7nG012VaM4X9JuG52nQ6o6ktvV3ysjz+vqcmTXfgR6xu3adYjulfIImqWurPZViJpSApOByOOI6GypqBgJdCnjz854i62AQPpOvyeOyo8+R/hZVkMUooGrimePdzVh+H46/8ZO3vnVjR/wd19K88UiUFBC8VdDRyiASiOWgZ+EcE7WP5q+eQQ2eJk/GcsXhEf9ltr5rnJGJq1MBcqaAoB1yAjMHBN/LgfBD9bY8F7sTao#Intent;scheme=myapp;package=com.arix.player;end&v=1795169941",
+    "logoUrl": "https://rashednet.com/mikrotik/uploads/channel_logos/ch_1795169941_572.jpg",
+    "sourceOrder": 135,
+    "defaultSourceOrder": 135
+  }
+]

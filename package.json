@@ -1,0 +1,20 @@
+{
+  "name": "ezznet",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.0.0 <23"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server/app.js",
+    "dev": "node server/app.js",
+    "db:migrate": "node database/migrate.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  }
+}

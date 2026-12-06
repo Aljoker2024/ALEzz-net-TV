@@ -1,0 +1,92 @@
+{
+  "brand": {
+    "pageTitle": "استراحة العز نت",
+    "logoUrl": "assets/logo.png"
+  },
+  "template": "cinema_neon",
+  "footerRights": "جميع الحقوق محفوظة © 2026 — استراحة العز نت",
+  "networkBadge": "خدمة البث التلفزيوني من شبكة استراحة العز نت",
+  "posterSubtitle": "استراحة العز نت للبث المباشر",
+  "notices": [
+    "أهلاً بكم في استراحة العز نت للبث المباشر",
+    "تم ترقية السيرفرات لضمان بث سريع وبدون تقطيع"
+  ],
+  "ticker": {
+    "enabled": true,
+    "tag": "إعلان هام",
+    "text": "أهلاً وسهلاً بكم في إستراحة العز نت للبث المباشر — بث سريع وبدون تقطيع",
+    "durationSeconds": 45,
+    "intervalMinutes": 2,
+    "backgroundColor": "#0f172a"
+  },
+  "videoAd": {
+    "enabled": false,
+    "url": "",
+    "intervalMinutes": 15
+  },
+  "slider": {
+    "enabled": true,
+    "intervalMs": 4500,
+    "slides": [
+      {
+        "type": "text",
+        "text": "🏆 استراحة العز نت — بث رياضي مباشر",
+        "link": ""
+      },
+      {
+        "type": "text",
+        "text": "📺 أفضل القنوات الإخبارية والمنوعة",
+        "link": ""
+      },
+      {
+        "type": "text",
+        "text": "⚡️ سيرفرات سريعة بدون تقطيع",
+        "link": ""
+      }
+    ]
+  },
+  "prayer": {
+    "enabled": true,
+    "country": "Yemen",
+    "city": "Taiz",
+    "method": 4,
+    "school": 0
+  },
+  "categories": {
+    "default": "all",
+    "display": "grid",
+    "tvDefault": "all",
+    "hidden": [],
+    "order": [],
+    "custom": []
+  },
+  "contacts": {
+    "whatsapp": "https://wa.me/771653774",
+    "telegram": "https://t.me/Eng_mohammed_alhmadi",
+    "phone": ""
+  },
+  "scheduleUrl": "https://ebengaza1.kesug.com",
+  "arixPlayerUrl": "https://play.google.com/store/apps/details?id=com.arix.player",
+  "smartTvPin": "653774",
+  "appearance": {
+    "defaultMode": "dark",
+    "allowModeToggle": true,
+    "accentColor": "#e7b65a",
+    "backgroundImage": "",
+    "themeColor": "gold",
+    "proTheme": "none"
+  },
+  "player": {
+    "showClock": true,
+    "showQualitySelector": true,
+    "defaultQuality": "auto"
+  },
+  "sportsLeagues": {
+    "enabled": false,
+    "items": []
+  },
+  "smartTvApps": {
+    "appUrl": "",
+    "playerUrl": ""
+  }
+}

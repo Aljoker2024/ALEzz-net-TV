@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c0e13">
+  <title>لوحة الإدارة | استراحة العز نت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/admin.css">
+  <script defer src="js/admin.js"></script>
+</head>
+<body>
+  <div class="admin-ambient" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite">تم</div>
+  <section class="login-wrap" id="loginScreen">
+    <div class="login-aside">
+      <a class="login-brand" href="index.html"><span class="login-brand-icon">ع</span><span><strong>استراحة العز نت</strong><small>إدارة آمنة عبر Manus</small></span></a>
+      <div class="login-aside-copy"><span class="login-overline">بوابة الإدارة</span><h1>كل تفاصيل<br><em>البث بين يديك.</em></h1><p>الدخول مخصص لهوية المالك لإدارة القنوات وإعدادات البث.</p></div>
+      <div class="login-aside-foot"><span class="live-indicator"></span> دخول Manus حصري</div>
+    </div>
+    <div class="login-card">
+      <div class="login-card-mark">⌘</div><span class="login-eyebrow">استراحة العز نت</span><h2>مرحبًا بعودتك</h2>
+      <p>سجّل الدخول بحساب Manus المعتمد للمتابعة.</p><p class="field-hint" dir="ltr" style="text-align:center">الحساب المعتمد: mohammed5062020@gmail.com</p>
+      <div class="login-err" id="loginErr" role="alert"></div>
+      <button id="manusLoginButton" type="button" class="btn btn-primary login-submit" onclick="startLogin()">تسجيل الدخول عبر Manus <span>↗</span></button>
+      <a class="back-link" href="index.html">العودة إلى صفحة البث <span>↗</span></a>
+      <small class="login-note">الوصول محصور بحساب المالك؛ لا يوجد تسجيل عام.</small>
+    </div>
+  </section>
+
+  <div id="adminApp" class="hidden">
+    <header class="admin-nav">
+      <a class="admin-nav-brand" href="admin.html"><span class="brand-monogram">ع</span><span><strong>استراحة العز نت</strong><small>لوحة التحكم</small></span></a>
+      <div class="admin-nav-actions"><span class="admin-status"><span></span> إعدادات الموقع</span><span class="admin-identity" id="adminIdentity" dir="ltr"></span><a href="index.html" class="btn-home" target="_blank" rel="noopener">معاينة الموقع <span>↗</span></a><button type="button" class="btn-logout" onclick="doLogout()">خروج</button></div>
+    </header>
+    <main class="admin-main">
+      <div class="page-head"><div><div class="admin-eyebrow"><span class="gold-rule"></span>مساحة المسؤول</div><h1>مركز إدارة الاستراحة</h1><p>إدارة القنوات والهوية والإعلانات من لوحة واحدة.</p></div><div class="page-head-badge"><span id="pageChannelCount">—</span><small>قناة في مكتبتك</small></div></div>
+      <div class="admin-notice"><span class="notice-icon">i</span><p>تُحفظ التغييرات في قاعدة Manus. ملفات JSON للنسخ الاحتياطية فقط؛ والمعاينة المحلية لا تعدّل بيانات الزوار.</p></div>
+
+      <section class="overview-grid" aria-label="ملخص الموقع">
+        <article class="overview-card"><span class="overview-label">زيارات الصفحة (تقريبية)</span><strong id="overviewVisits">0</strong><small>زيارة واحدة لكل تبويب؛ دون تخزين عناوين IP</small></article>
+        <article class="overview-card"><span class="overview-label">القنوات الظاهرة</span><strong id="overviewChannels">0</strong><small><span id="overviewHiddenChannels">0</span> مخفية مؤقتًا</small></article>
+        <article class="overview-card share-card"><span class="overview-label">رابط الصفحة الحالية</span><a id="shareSiteUrl" href="index.html" target="_blank" rel="noopener" dir="ltr"></a><div class="share-actions"><button type="button" class="btn btn-ghost" onclick="copyCurrentSiteLink()">نسخ الرابط</button><button type="button" class="btn btn-ghost" onclick="shareCurrentSite()">مشاركة</button></div><small>بعد النشر يظهر هنا النطاق العام للموقع.</small></article>
+        <article class="overview-card overview-activity"><span class="overview-label">آخر تغييرات القنوات</span><div id="activityList" class="activity-list"><p class="hint">لا توجد تغييرات مسجلة بعد.</p></div></article>
+      </section>
+
+      <nav class="tabs" aria-label="أقسام الإدارة">
+        <button type="button" class="tab-btn active" data-tab="settings" onclick="switchTab('settings')">⚙ الإعدادات العامة</button>
+        <button type="button" class="tab-btn" data-tab="channels" onclick="switchTab('channels')">▣ إدارة القنوات</button>
+        <button type="button" class="tab-btn" data-tab="ads" onclick="switchTab('ads')">▤ الإعلانات والتنويهات</button>
+        <button type="button" class="tab-btn" data-tab="appearance" onclick="switchTab('appearance')">◈ الثيم والنسخ الاحتياطي</button>
+      </nav>
+
+      <section id="tab-settings" class="tab-content"><div class="form-grid">
+        <section class="card span-two">
+          <div class="card-h"><div class="card-icon icon-gold">Aa</div><div><h2>هوية المنصة</h2><p>اسم الصفحة والشعار والقالب المرئي.</p></div><span class="tag tag-free">أساسي</span></div>
+          <div class="grid-2"><div class="form-group"><label for="cfgPageTitle">اسم الصفحة / الشبكة</label><input type="text" id="cfgPageTitle" maxlength="180" placeholder="استراحة العز نت"></div><div class="form-group"><label for="cfgLogoUrl">مسار أو رابط الشعار</label><input type="text" id="cfgLogoUrl" placeholder="assets/logo.png" dir="ltr"><input type="file" id="cfgLogoFile" accept="image/png,image/jpeg,image/webp,image/gif" onchange="uploadLogoFile(event)"><img id="logoPreview" class="admin-image-preview" alt="معاينة الشعار" hidden></div></div>
+          <div class="form-group"><label>قالب الصفحة</label><div class="tmpl-grid"><label class="tmpl-opt"><input type="radio" name="template" value="cinema_neon"><span class="tmpl-preview tmpl-cinema">◉</span><span><strong>Cinema Neon</strong><small>سينمائي ليلي</small></span></label><label class="tmpl-opt"><input type="radio" name="template" value="sport_dark"><span class="tmpl-preview tmpl-sport">⚽</span><span><strong>Sport Dark</strong><small>طابع رياضي</small></span></label><label class="tmpl-opt"><input type="radio" name="template" value="modern_grid"><span class="tmpl-preview tmpl-grid">▦</span><span><strong>Modern Grid</strong><small>شبكة عصرية</small></span></label></div></div>
+        </section>
+
+        <section class="card span-two">
+          <div class="card-h"><div class="card-icon icon-amber">▦</div><div><h2>إعدادات التصنيفات</h2><p>اختر الافتراضي للزوار والتلفاز، وأدر إظهار الفئات.</p></div></div>
+          <div class="grid-2"><div class="form-group"><label for="cfgDefaultCat">التصنيف الافتراضي للهواتف والمتصفحات</label><select id="cfgDefaultCat"></select></div><div class="form-group"><label for="cfgTvDefaultCat">التصنيف الافتراضي للتلفاز الذكي</label><select id="cfgTvDefaultCat"></select></div></div>
+          <div class="form-group"><label for="cfgCategoryDisplay">طريقة عرض الفئات</label><select id="cfgCategoryDisplay"><option value="grid">أزرار الفئات</option><option value="responsive">شبكة متجاوبة</option><option value="dropdown">قائمة منسدلة</option></select></div>
+          <h3 class="subheading">ترتيب الفئات — اسحب العناصر، وسيبقى «الكل» أولًا</h3><div id="categoryOrderList" class="category-order-list" aria-label="ترتيب فئات الموقع"></div>
+          <h3 class="subheading">إظهار الفئات للزوار</h3><div id="categoryVisibilityList" class="category-visibility-grid"></div>
+          <div class="inline-create category-create"><label class="form-group" for="newCategoryName">إضافة فئة مخصصة<input id="newCategoryName" type="text" maxlength="48" placeholder="مثال: وثائقية"></label><label class="form-group" for="newCategoryIcon">الأيقونة<input id="newCategoryIcon" type="text" maxlength="8" value="✦"></label><label class="form-group" for="newCategoryColor">اللون<input id="newCategoryColor" type="color" value="#e7b65a"></label><button type="button" class="btn btn-ghost" onclick="addCustomCategory()">إضافة فئة</button></div>
+          <div id="customCategoryList" class="custom-category-list"></div>
+          <p class="field-hint">تغيير إظهار الفئة لا يحذف قنواتها. يختار التلفاز الذكي الفئة الافتراضية تلقائيًا حسب الجهاز، ويمكن اختبارها عبر إضافة ‎?tv=1‎ للرابط.</p>
+        </section>
+
+        <section class="card">
+          <div class="card-h"><div class="card-icon icon-blue">✳</div><div><h2>رسائل أسفل المشغل</h2><p>أدر كل تنويه بشكل مستقل (حتى 20).</p></div></div>
+          <div class="inline-create"><label class="form-group" for="noticeNewText">تنويه جديد أو تعديل المحدد<input id="noticeNewText" type="text" maxlength="500" placeholder="اكتب التنويه هنا"></label><button id="noticeAddButton" type="button" class="btn btn-primary" onclick="addNotice()">إضافة</button><button id="noticeCancelEdit" type="button" class="btn btn-ghost hidden" onclick="cancelNoticeEdit()">إلغاء</button></div>
+          <div id="noticeItems" class="notice-items"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-h"><div class="card-icon icon-green">↗</div><div><h2>التواصل وروابط الخدمة</h2><p>أدخل الروابط التي تريد إظهارها للزوار.</p></div></div>
+          <div class="form-group"><label for="cfgWhatsapp">واتساب</label><input type="url" id="cfgWhatsapp" dir="ltr" placeholder="https://wa.me/..."></div>
+          <div class="form-group"><label for="cfgTelegram">تلغرام</label><input type="url" id="cfgTelegram" dir="ltr" placeholder="https://t.me/..."></div>
+          <div class="form-group"><label for="cfgPhone">رقم هاتف اختياري</label><input type="tel" id="cfgPhone" dir="ltr" placeholder="+967..."></div>
+          <div class="form-group"><label for="cfgSchedule">رابط جدول المباريات</label><input type="url" id="cfgSchedule" dir="ltr"></div>
+          <div class="form-group"><label for="cfgArix">رابط تحميل ARIX Player</label><input type="url" id="cfgArix" dir="ltr"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-h"><div class="card-icon icon-violet">▣</div><div><h2>روابط التلفاز الذكي</h2><p>روابط اختيارية يحددها مالك الموقع.</p></div></div>
+          <div class="form-group"><label for="cfgSmartTvAppUrl">رابط التطبيق</label><input type="url" id="cfgSmartTvAppUrl" dir="ltr" placeholder="https://..."></div>
+          <label class="switch-row"><input type="checkbox" id="cfgSmartTvAppEnabled"><span class="switch-ui"></span><span>إظهار زر تطبيق التلفاز الذكي للزوار</span></label>
+          <div class="form-group"><label for="cfgSmartTvPlayerUrl">رابط المشغل</label><input type="url" id="cfgSmartTvPlayerUrl" dir="ltr" placeholder="https://..."></div>
+          <label class="switch-row"><input type="checkbox" id="cfgSmartTvPlayerEnabled"><span class="switch-ui"></span><span>إظهار زر مشغل التلفاز الذكي للزوار</span></label>
+          <div class="form-group"><label for="cfgPin">PIN للشاشات الذكية (لا يظهر للزوار)</label><input type="text" id="cfgPin" maxlength="40" class="pin-input"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-h"><div class="card-icon icon-amber">◉</div><div><h2>مواقيت الصلاة</h2><p>البلد والمدينة وطريقة الحساب.</p></div></div>
+          <label class="switch-row"><input type="checkbox" id="cfgPrayerEnabled"><span class="switch-ui"></span><span>إظهار مواقيت الصلاة</span></label>
+          <div class="grid-2"><div class="form-group"><label for="cfgPrayerCountry">الدولة</label><select id="cfgPrayerCountry"><option value="Yemen">اليمن</option><option value="Saudi Arabia">السعودية</option><option value="Egypt">مصر</option><option value="Syria">سوريا</option><option value="Iraq">العراق</option><option value="Jordan">الأردن</option><option value="United Arab Emirates">الإمارات</option><option value="Turkey">تركيا</option></select></div><div class="form-group"><label for="cfgPrayerCity">المدينة</label><input type="text" id="cfgPrayerCity" dir="ltr" placeholder="Taiz"></div></div>
+          <div class="grid-2"><div class="form-group"><label for="cfgPrayerMethod">طريقة الحساب</label><select id="cfgPrayerMethod"><option value="4">أم القرى (مكة)</option><option value="5">الهيئة المصرية</option><option value="3">رابطة العالم الإسلامي</option><option value="13">Diyanet تركيا</option></select></div><div class="form-group"><label for="cfgPrayerSchool">مذهب العصر</label><select id="cfgPrayerSchool"><option value="0">الجمهور</option><option value="1">حنفي</option></select></div></div>
+        </section>
+
+        <section class="card span-two">
+          <div class="card-h"><div class="card-icon icon-blue">≋</div><div><h2>نصوص وهوية إضافية</h2><p>الحقوق وعلامة الشبكة والنص تحت زر المشغل.</p></div></div>
+          <div class="grid-2"><div class="form-group"><label for="cfgFooterRights">نص الحقوق في التذييل</label><input type="text" id="cfgFooterRights"></div><div class="form-group"><label for="cfgNetworkBadge">نص شارة الشبكة</label><input type="text" id="cfgNetworkBadge"></div></div>
+          <div class="form-group"><label for="cfgPosterSub">نص تحت زر التشغيل</label><input type="text" id="cfgPosterSub"></div>
+        </section>
+      </div></section>
+
+      <section id="tab-channels" class="tab-content hidden">
+        <section class="card channels-admin-card">
+          <div class="card-h channels-card-heading"><div class="card-icon icon-gold">▣</div><div><h2>مكتبة القنوات <span class="inline-count" id="chCount">0</span></h2><p>الإخفاء لا يحذف القناة؛ حذفها لا يعتمد إلا بعد الحفظ.</p></div><button type="button" class="btn btn-primary add-channel-btn" onclick="openChannelModal()"><span>＋</span> إضافة قناة</button></div>
+          <div class="channel-tools"><label class="channel-search"><span>⌕</span><input type="search" id="chSearch" placeholder="ابحث باسم القناة..." oninput="renderChannelList()"></label><label class="select-all-row"><input type="checkbox" id="selectAllChannels" onchange="toggleAllChannelsSelected(this.checked)"> تحديد الكل</label><div class="data-tools"><select id="selectedCategoryMove" aria-label="نقل القنوات المحددة إلى فئة"></select><button type="button" class="btn btn-ghost" onclick="moveSelectedChannelsToCategory()">نقل المحدد</button><button type="button" class="btn btn-ghost" onclick="setSelectedChannelsVisible(false)">إخفاء المحدد</button><button type="button" class="btn btn-ghost" onclick="setSelectedChannelsVisible(true)">إظهار المحدد</button><button type="button" class="btn btn-ghost" onclick="restoreDefaultOrder()">استعادة الترتيب الأساسي</button><label class="btn btn-ghost import-button">استيراد القنوات<input type="file" accept=".json,application/json" onchange="importChannelsFile(event)"></label></div></div>
+          <div id="channelsList" class="channels-list"></div>
+        </section>
+      </section>
+
+      <section id="tab-ads" class="tab-content hidden"><div class="form-grid">
+        <section class="card span-two pro-card"><div class="card-h"><div class="card-icon icon-amber">≋</div><div><h2>شريط الإعلان الإخباري</h2><p>شريط متحرك يظهر داخل المشغل.</p></div></div>
+          <label class="switch-row"><input type="checkbox" id="cfgTickerEnabled"><span class="switch-ui"></span><span>تفعيل الشريط داخل المشغل</span></label>
+          <div class="grid-2"><div class="form-group"><label for="cfgTickerTag">وسم الشريط</label><input type="text" id="cfgTickerTag" maxlength="80" placeholder="إعلان هام"></div><div class="form-group"><label for="cfgTickerText">نص الشريط</label><input type="text" id="cfgTickerText" maxlength="1000"></div></div>
+          <div class="grid-3"><div class="form-group"><label for="cfgTickerDuration">مدة الظهور (ثانية) — ‎-1 دائم</label><input type="number" id="cfgTickerDuration" value="45"></div><div class="form-group"><label for="cfgTickerInterval">التكرار كل (دقيقة)</label><input type="number" id="cfgTickerInterval" min="1" value="2"></div><div class="form-group"><label for="cfgTickerPreset">خلفية الشريط</label><select id="cfgTickerPreset" onchange="applyTickerPreset()"><option value="#0f172a">داكن</option><option value="#052e16">أخضر</option><option value="#082f49">أزرق</option><option value="#4c0519">قرمزي</option><option value="#3b0764">بنفسجي</option><option value="custom">لون مخصص</option></select><input class="color-input" type="color" id="cfgTickerColor" value="#0f172a" aria-label="لون مخصص لخلفية الشريط"></div></div>
+        </section>
+        <section class="card pro-card pro-red"><div class="card-h"><div class="card-icon icon-red">▶</div><div><h2>إعلان فيديو منتصف البث</h2><p>يُعرض ثم يعود تلقائيًا إلى القناة.</p></div></div><label class="switch-row"><input type="checkbox" id="cfgAdEnabled"><span class="switch-ui"></span><span>تفعيل إعلان الفيديو</span></label><div class="form-group"><label for="cfgAdUrl">رابط فيديو الإعلان (MP4 مباشر)</label><input type="url" id="cfgAdUrl" dir="ltr" placeholder="https://.../ad.mp4"></div><div class="form-group"><label for="cfgAdInterval">التكرار كل (دقيقة)</label><input type="number" id="cfgAdInterval" min="1" value="15"></div></section>
+        <section class="card pro-card"><div class="card-h"><div class="card-icon icon-blue">▧</div><div><h2>سلايدر البنرات</h2><p>شرائح نصية أو صور أسفل المشغل.</p></div></div><label class="switch-row"><input type="checkbox" id="cfgSliderEnabled"><span class="switch-ui"></span><span>إظهار السلايدر</span></label><div class="form-group"><label for="cfgSliderInterval">مدة كل شريحة (مللي ثانية)</label><input type="number" id="cfgSliderInterval" min="1000" value="4500"></div><div class="grid-2"><div class="form-group"><label for="cfgSliderSlides">محتوى الشرائح — سطر لكل نص أو رابط صورة</label><textarea id="cfgSliderSlides" rows="5" placeholder="نص الشريحة 1&#10;https://example.com/banner.jpg"></textarea><input type="file" id="cfgBannerUpload" accept="image/png,image/jpeg,image/webp,image/gif" onchange="uploadBannerFile(event)"></div><div class="form-group"><label for="cfgSliderLinks">روابط الشرائح — سطر مقابل لكل شريحة (اختياري)</label><textarea id="cfgSliderLinks" rows="5" dir="ltr" placeholder="https://example.com/page"></textarea></div></div><p class="field-hint">رفع الصورة يحفظها في Manus Storage ثم يضيف مسارها إلى القائمة. استبدال صورة قديمة لا يحذف الأصل المخزّن.</p></section>
+      </div></section>
+
+      <section id="tab-appearance" class="tab-content hidden"><div class="form-grid">
+        <section class="card"><div class="card-h"><div class="card-icon icon-violet">◈</div><div><h2>ألوان الثيم</h2><p>اختر لوحة ألوان متناسقة للموقع.</p></div></div><div class="theme-choice-grid" id="themeColorChoices"><label class="theme-choice"><input type="radio" name="themeColor" value="gold"><span class="swatch swatch-gold"></span><strong>ذهبي</strong></label><label class="theme-choice"><input type="radio" name="themeColor" value="emerald"><span class="swatch swatch-emerald"></span><strong>زمردي</strong></label><label class="theme-choice"><input type="radio" name="themeColor" value="blue"><span class="swatch swatch-blue"></span><strong>أزرق</strong></label><label class="theme-choice"><input type="radio" name="themeColor" value="ruby"><span class="swatch swatch-ruby"></span><strong>ياقوتي</strong></label><label class="theme-choice"><input type="radio" name="themeColor" value="violet"><span class="swatch swatch-violet"></span><strong>بنفسجي</strong></label></div></section>
+        <section class="card"><div class="card-h"><div class="card-icon icon-gold">✦</div><div><h2>ثيمات PRO</h2><p>تدرّج إضافي للهوية البصرية.</p></div></div><div class="pro-theme-options"><label><input type="radio" name="proTheme" value="none"><span>بدون ثيم PRO</span></label><label><input type="radio" name="proTheme" value="pro_neon_gold"><span>نيون ذهبي</span></label><label><input type="radio" name="proTheme" value="pro_cyber_cyan"><span>سايبر سماوي</span></label><label><input type="radio" name="proTheme" value="pro_cosmic_violet"><span>كوني بنفسجي</span></label></div><p class="field-hint">تظل هذه الثيمات مظهرًا فقط؛ لا تنشئ باقات أو اشتراكات أو حسابات إضافية.</p></section>
+        <section class="card span-two"><div class="card-h"><div class="card-icon icon-blue">⇄</div><div><h2>النسخ الاحتياطية</h2><p>نزّل إعدادات الموقع والقنوات أو استورد نسخة محفوظة لديك.</p></div></div><div class="import-export-actions"><button type="button" class="btn btn-ok" onclick="exportAll()">↓ تنزيل نسخة JSON احتياطية</button><label class="btn btn-ghost import-button">↑ استيراد config.json<input type="file" accept=".json,application/json" onchange="importConfigFile(event)"></label><button type="button" class="btn btn-ghost" onclick="switchTab('channels')">استيراد channels.json من تبويب القنوات</button></div><p class="field-hint">الاستيراد يحدّث النموذج فقط؛ اضغط «حفظ التغييرات» لاعتماده. لا يتضمن التصدير كلمة مرور محلية.</p></section>
+      </div></section>
+      <footer class="admin-footer"><span>استراحة العز نت</span><span>لوحة المالك — محفوظة في قاعدة Manus</span></footer>
+    </main>
+    <div class="sticky-save"><span class="save-hint">تُعتمد التغييرات في قاعدة Manus عند الحفظ.</span><button type="button" class="btn btn-ghost" onclick="applyLocalPreview()">معاينة محلية</button><button type="button" class="btn btn-ok" id="saveDatabaseButton" onclick="saveToDatabase()">حفظ التغييرات في قاعدة Manus <span>✓</span></button></div>
+  </div>
+
+      <div class="modal-bg" id="channelModal" role="presentation"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="chModalTitle"><div class="modal-heading"><span class="modal-icon">▣</span><div><h2 id="chModalTitle">إضافة قناة</h2><p>أدخل بيانات القناة ومصدر التشغيل.</p></div><button type="button" class="modal-close" onclick="closeChannelModal()" aria-label="إغلاق">×</button></div><input type="hidden" id="chEditId"><div class="form-group"><label for="chName">اسم القناة</label><input type="text" id="chName" required maxlength="255"></div><div class="grid-2"><div class="form-group"><label for="chCategory">التصنيف</label><select id="chCategory" onchange="updateCategoryOrderInput()"></select></div><div class="form-group"><label for="chOrder">ترتيب العرض العام</label><input type="number" id="chOrder" value="0"></div><div class="form-group"><label for="chCategoryOrder">الترتيب داخل الفئة</label><input type="number" id="chCategoryOrder" min="1" value="1"></div></div><div class="form-group"><label for="chLogo">مسار أو رابط الشعار</label><input type="text" id="chLogo" dir="ltr" placeholder="https://..."><input type="file" id="chLogoFile" accept="image/png,image/jpeg,image/webp,image/gif" onchange="uploadChannelLogo(event)"></div><div class="form-group"><label for="chStream">رابط البث الداخلي (M3U8)</label><input type="url" id="chStream" dir="ltr" placeholder="https://.../index.m3u8"></div><div class="form-group"><label for="chExternal">رابط خارجي (Intent / مشغل)</label><input type="text" id="chExternal" dir="ltr" placeholder="intent://..."></div><div class="form-group"><label for="chBadge">شارة القناة (اختياري)</label><input type="text" id="chBadge" maxlength="40" placeholder="مثال: مباشر أو جديد"></div><label class="switch-row"><input type="checkbox" id="chVisible"><span class="switch-ui"></span><span>إظهار القناة للزوار</span></label><p class="field-hint">إذا وُجد رابط بث داخلي، سيعمل داخل الصفحة؛ وإلا يستخدم الرابط الخارجي. الملفات المرفوعة متاحة عبر مسار ثابت في Manus Storage.</p><div class="modal-actions"><button type="button" class="btn btn-ok" onclick="saveChannelModal()">حفظ القناة في النموذج</button><button type="button" class="btn btn-ghost" onclick="closeChannelModal()">إلغاء</button></div></section></div>
+</body>
+</html>

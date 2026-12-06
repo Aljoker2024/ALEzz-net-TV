@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-template="cinema_neon">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="استراحة العز نت — قنوات تلفزيونية مباشرة، رياضية وإخبارية ومنوعة.">
+  <meta name="referrer" content="no-referrer">
+  <title>استراحة العز نت | البث المباشر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/site-enhancements.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="site-shell">
+    <div class="header-wrapper">
+      <header class="site-header">
+        <a class="brand-container" href="index.html" aria-label="الصفحة الرئيسية لاستراحة العز نت">
+          <span class="brand-mark"><img src="assets/logo.png" class="brand-logo-img" alt="شعار استراحة العز نت" onerror="this.style.display='none'"></span>
+          <span class="brand-copy"><span class="brand-kicker">منصّة المشاهدة المباشرة</span><span class="logo">استراحة العز نت</span></span>
+        </a>
+        <div class="header-actions">
+          <button class="header-btn search-toggle" id="searchToggleBtn" type="button" onclick="toggleSearch()" aria-label="فتح البحث"><span aria-hidden="true">⌕</span><span>بحث</span></button>
+          <button class="header-btn theme-toggle" type="button" onclick="toggleMode()" aria-label="تبديل المظهر"><span id="modeIcon" aria-hidden="true">☾</span></button>
+        </div>
+      </header>
+      <div class="search-slide-bar" id="searchSlideBar"><div class="search-inner"><span class="search-icon-inside" aria-hidden="true">⌕</span><input type="search" id="searchBar" class="search-box-compact" placeholder="ابحث باسم القناة..." autocomplete="off" oninput="searchChannels()" aria-label="ابحث عن قناة"></div></div>
+      <nav class="sub-header-bar" aria-label="روابط سريعة">
+        <button type="button" class="custom-action-btn fav-btn-action" id="favToggleBtn" onclick="toggleFavoritesMode()"><span aria-hidden="true">☆</span><span id="favBtnLabel">قنواتي المفضلة</span></button>
+        <a href="https://ebengaza1.kesug.com" class="custom-action-btn schedule-btn-action" target="_blank" rel="noopener"><span aria-hidden="true">▦</span><span>جدول المباريات</span><span class="external-mark" aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+    <main>
+      <section class="player-container" aria-label="مشغل البث المباشر">
+        <div class="section-eyebrow"><span class="eyebrow-line"></span><span>شاهد مباشرة</span><span class="eyebrow-note">اختر قناة واستمتع بالبث</span></div>
+        <div class="tv-frame" id="tvFrame" onclick="handlePlayerClick(event)">
+          <div class="monitor-top-bar"><div class="monitor-status-left"><span class="rec-badge"><span class="rec-dot"></span> مباشر</span><button class="quality-menu-toggle" id="qualityMenuToggle" type="button" onclick="toggleQualityMenu(event)" aria-haspopup="true" aria-expanded="false" aria-controls="qualityOverlay"><span>الجودة</span><span class="quality-gear" aria-hidden="true">⚙</span><span class="quality-current" id="activeQualityIndicator">تلقائي</span><span class="quality-chevron" aria-hidden="true">▾</span></button></div><div class="monitor-live-clock" id="phoneLiveClock"><span class="clock-label">توقيتك المحلي</span><span id="clockTimeDigits">--:--:--</span><span class="period-badge" id="clockPeriod">--</span></div></div>
+          <div class="video-ad-badge" id="videoAdBadge">إعلان ترويجي</div>
+          <div class="player-poster-overlay" id="playerPoster"><div class="poster-orbit poster-orbit-one"></div><div class="poster-orbit poster-orbit-two"></div><div class="poster-content"><div class="poster-brand-icon" aria-hidden="true">ع</div><div class="poster-play-btn" aria-hidden="true">▶</div><p class="poster-overline">تجربة مشاهدة متجددة</p><p class="poster-title">اختر قناتك وابدأ المشاهدة</p><p class="poster-subtitle">استراحة العز نت للبث المباشر</p></div></div>
+          <div class="channel-transition-overlay" id="channelTransitionOverlay"><div class="channel-transition-content"><span class="channel-transition-badge"><span class="loading-ring"></span> جارٍ تشغيل القناة...</span><p class="channel-transition-title" id="transitionChannelName">يرجى الانتظار ثوانٍ معدودة</p></div></div>
+          <div class="quality-overlay" id="qualityOverlay"><span>الجودة</span><select class="quality-select" id="qualitySelect" onchange="changeQuality(this.value)" aria-label="اختيار جودة البث"><option value="-1">تلقائي (Auto)</option></select></div>
+          <div class="player-ticker-bar" id="playerTickerBar"><div class="player-ticker-tag">إعلان هام</div><div class="player-ticker-content" id="tickerMarqueeContainer"><span class="player-ticker-text" id="tickerTextSpan">أهلاً وسهلاً بكم في إستراحة العز نت للبث المباشر — بث سريع وبدون تقطيع</span></div></div>
+          <video id="video" controls playsinline preload="metadata" aria-label="مشغل القناة"></video>
+        </div>
+        <div class="current-channel-badge" id="currentChannelBadge"><div class="current-channel-copy"><span class="current-channel-label">القناة الآن</span><span class="current-name-highlight" id="currentChannelNameText">بانتظار اختيار قناة...</span></div><span class="pulse-stream-indicator"><span class="pulse-dot"></span> بث حي</span></div>
+        <div class="admin-notice-card"><span class="notice-symbol" aria-hidden="true">✳</span><p class="admin-message-content" id="adminNoticeText">أهلاً بكم في خدمة البث المباشر الخاصة بشبكتنا</p><span class="notice-countdown" id="noticeTimer">7s</span></div>
+      </section>
+      <section class="prayer-times-wrapper" id="prayerTimesBox" aria-label="مواقيت الصلاة" style="display:none"><div class="prayer-card-container"><div class="prayer-header-strip"><div class="prayer-title-badge"><span class="prayer-symbol" aria-hidden="true">◉</span><div><strong>مواقيت الصلاة</strong><small>أوقات اليوم</small></div></div><div class="prayer-location-badge"><span aria-hidden="true">⌖</span><span id="prayerLocationLabel">تعز</span></div></div><div class="prayer-grid-items"><div class="prayer-item-box" id="prayerBox_Fajr"><span class="prayer-name">الفجر</span><span class="prayer-time" id="prayerTime_Fajr">--:--</span></div><div class="prayer-item-box" id="prayerBox_Dhuhr"><span class="prayer-name">الظهر</span><span class="prayer-time" id="prayerTime_Dhuhr">--:--</span></div><div class="prayer-item-box" id="prayerBox_Asr"><span class="prayer-name">العصر</span><span class="prayer-time" id="prayerTime_Asr">--:--</span></div><div class="prayer-item-box" id="prayerBox_Maghrib"><span class="prayer-name">المغرب</span><span class="prayer-time" id="prayerTime_Maghrib">--:--</span></div><div class="prayer-item-box" id="prayerBox_Isha"><span class="prayer-name">العشاء</span><span class="prayer-time" id="prayerTime_Isha">--:--</span></div></div></div></section>
+      <section class="pro-slider-container" aria-label="إعلانات وعروض الاستراحة"><div class="pro-slider-track-wrap"><div class="pro-slider-slide active-slide"><div class="slide-content slide-sport"><span class="slide-symbol">01</span><span>استراحة العز نت — بث رياضي مباشر</span><span class="slide-arrow">↗</span></div></div><div class="pro-slider-slide"><div class="slide-content slide-news"><span class="slide-symbol">02</span><span>أفضل القنوات الإخبارية والمنوعة</span><span class="slide-arrow">↗</span></div></div><div class="pro-slider-slide"><div class="slide-content slide-speed"><span class="slide-symbol">03</span><span>سيرفرات سريعة، مشاهدة أكثر سلاسة</span><span class="slide-arrow">↗</span></div></div></div></section>
+      <section class="channel-library" aria-labelledby="channelsHeading"><div class="library-heading"><div><div class="section-eyebrow"><span class="eyebrow-line"></span><span>دليلك للمشاهدة</span></div><h1 id="channelsHeading">القنوات <span class="heading-accent">المباشرة</span></h1><p class="library-description">تصفّح القنوات حسب اهتمامك، أو ابحث عن اسم قناتك المفضلة.</p></div><div class="library-count"><span class="count-value" id="visibleChannelCount">0</span><span class="count-label">قناة متاحة</span></div></div>
+        <div class="categories-wrapper"><div class="compact-categories-nav style-grid" id="categoriesNavContainer"><button type="button" class="cat-pill active" data-category="all" onclick="filterChannels('all', this)"><span class="cat-icon">✦</span> الكل</button><button type="button" class="cat-pill sport-pill" data-category="sport" onclick="filterChannels('sport', this)"><span class="cat-icon">◉</span> رياضة</button><button type="button" class="cat-pill" data-category="news" onclick="filterChannels('news', this)"><span class="cat-icon">◎</span> إخبارية</button><button type="button" class="cat-pill" data-category="kids" onclick="filterChannels('kids', this)"><span class="cat-icon">✧</span> أطفال</button><button type="button" class="cat-pill" data-category="monoat" onclick="filterChannels('monoat', this)"><span class="cat-icon">▣</span> منوعات</button><button type="button" class="cat-pill" data-category="islam" onclick="filterChannels('islam', this)"><span class="cat-icon">☾</span> إسلامية</button><button type="button" class="cat-pill" data-category="aflam" onclick="filterChannels('aflam', this)"><span class="cat-icon">▣</span> أفلام ومسلسلات</button></div><div class="categories-dropdown-container"><label class="visually-hidden" for="categoriesDropdownSelect">تصفية الفئات</label><select class="categories-dropdown-select" id="categoriesDropdownSelect" onchange="filterChannelsDropdown(this.value)"></select></div></div>
+        <div class="player-card-wrapper" id="arixPlayerCard" style="display:none"><a href="https://play.google.com/store/apps/details?id=com.arix.player" target="_blank" rel="noopener" class="download-player-card"><span class="arix-icon" aria-hidden="true">▶</span><span class="arix-copy"><strong>مشغل ARIX المعتمد</strong><small>لتشغيل روابط البث الرياضي بثبات</small></span><span class="arix-download">تحميل <span aria-hidden="true">↓</span></span></a></div>
+        <div class="smart-tv-links" id="smartTvLinks" hidden><a id="smartTvAppLink" class="custom-action-btn" target="_blank" rel="noopener" hidden>تطبيق التلفاز الذكي ↗</a><a id="smartTvPlayerLink" class="custom-action-btn" target="_blank" rel="noopener" hidden>مشغل التلفاز الذكي ↗</a></div>
+        <div class="channels" id="channels" aria-live="polite"></div><div class="empty-state" id="channelsEmptyState" hidden><span class="empty-mark">⌕</span><strong>لم نعثر على قنوات</strong><span>جرّب كلمة بحث أخرى أو اختر فئة مختلفة.</span></div>
+      </section>
+    </main>
+    <footer class="custom-footer"><span class="footer-brand-mark">ع</span><p class="rights-text">جميع الحقوق محفوظة © 2026 — استراحة العز نت</p></footer>
+  </div>
+  <div class="fav-modal-backdrop" id="favConfirmModal" onclick="handleFavModalBackdrop(event)" role="presentation"><section class="fav-modal-card" role="dialog" aria-modal="true" aria-labelledby="favModalTitle"><div class="fav-modal-icon">☆</div><h2 class="fav-modal-title" id="favModalTitle">تأكيد الإجراء</h2><p class="fav-modal-desc" id="favModalDesc">هل أنت متأكد؟</p><div class="fav-modal-actions"><button type="button" class="fav-modal-btn fav-modal-btn-confirm" id="favModalConfirmBtn">نعم، تأكيد</button><button type="button" class="fav-modal-btn fav-modal-btn-cancel" onclick="closeFavModal()">إلغاء</button></div></section></div>
+  <aside class="floating-bottom-dock" aria-label="التواصل مع الاستراحة"><div class="network-badge-strip">خدمة البث التلفزيوني من شبكة <strong>استراحة العز نت</strong></div><div class="floating-contact-bar"><a href="https://wa.me/771653774" target="_blank" rel="noopener" class="contact-btn btn-wa"><span class="contact-symbol" aria-hidden="true">◉</span> واتساب</a><a href="https://t.me/Eng_mohammed_alhmadi" target="_blank" rel="noopener" class="contact-btn btn-tg"><span class="contact-symbol" aria-hidden="true">➤</span> تلغرام</a><a href="#" id="phoneContact" class="contact-btn btn-phone" hidden>اتصال</a></div></aside>
+</body>
+</html>
